@@ -18,7 +18,7 @@ A key benefit to OBO is that since each curation team has a narrower mandate (as
 
 ###For software developers and IT implementers
 
-Currently there is an open-source family of tools that enables one to identify needed terms ([Ontobee](http://www.ontobee.org/),[Bioportal](http://bioportal.bioontology.org),[AberOWL](http://aber-owl.net) ), and to assemble an umbrella ontology from import files ([OntoFox](http://ontofox.hegroup.org)), and to curate it with additional elements ([Protege](http://protege.stanford.edu)).  
+Currently there is an open-source family of tools that enables one to identify needed terms ([Ontobee](http://www.ontobee.org/),[Bioportal](http://bioportal.bioontology.org),[AberOWL](http://aber-owl.net), [OLS](https://www.ebi.ac.uk/ols/), and to assemble an umbrella ontology from import files ([OntoFox](http://ontofox.hegroup.org)), and to curate it with additional elements ([Protege](http://protege.stanford.edu)).  
 
 Commercial use of ontology is still trailing academic use by a wide margin, probably because much work in the biological and medical sciences involves a flood of new discoveries whose vocabulary has to be managed globally in order to avoid rampant confusion – so academics have the mandate to confront the problem.  There are commercial tools for managing ontology and other semantic content, and there are commercial success stories such as https://www.palantir.com and http://www.cognitum.eu.
 
