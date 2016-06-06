@@ -4,7 +4,7 @@ The IRIDA (Integrated Rapid Infectious Disease Analysis) team is developing a ge
 
 Harmonization of the genomic epidemiology ontology can only be achieved by consensus and wide adoption, and international input and expertise is crucial to achieve these goals. As such, we are forming an **International Genomic Epidemiology Application Ontology Consortium** and would like invite any interested individuals or groups to participate.
 
-If you'd like to join the consortium, or find out more information regarding our goals and activities, please contact us at ontology-group-irida@googlegroups.com or sign up to our email list at: https://lists.sourceforge.net/lists/listinfo/genepio-consortium 
+If you'd like to join the consortium, or find out more information regarding our goals and activities, please contact us at ontology-group-irida@googlegroups.com or sign up to our email list at: https://groups.google.com/forum/#!forum/genepio/join
 
 We will have an Alpha GenEpiO Upper Level Schema document ready for public review soon.  In the meantime, here is an **[in-development proof sheet](http://htmlpreview.github.io/?https://github.com/GenEpiO/genepio/blob/master/proofsheet/index.html)** of the data specifications and measurable datums it contains.
 
