@@ -15,11 +15,11 @@ The Leadership group ultimately maintains control of the GenEpiO ontology. It is
 - Managing the membership list and genepio-announce and genepio email lists (https://groups.google.com/forum/#!forum/genepio-announce and https://groups.google.com/forum/#!forum/genepio)
  
 The GenEpiO project arose from the need for standardized vocabulary to be applied in the IRIDA.ca rapid enteric pathogen sequencing and analysis project.  Stemming from this, currently the GenEpiO leadership group consists of IRIDA ontology group people:
- 
-    **William Hsiao** (BC Centre for Disease Control/UBC, IRIDA Project co-PI, GenEpiO PI))
-    **Fiona Brinkman** (Simon Fraser University, IRIDA Project PI, GenEpiO co-PI)
-    **Emma Griffiths** (Simon Fraser University, Ontology Project Co-ordinator)
-    **Damion Dooley** (UBC, Lead Ontology Software Developer)
+
+- **William Hsiao** (BC Centre for Disease Control/UBC, IRIDA Project co-PI, GenEpiO PI))
+- **Fiona Brinkman** (Simon Fraser University, IRIDA Project PI, GenEpiO co-PI)
+- **Emma Griffiths** (Simon Fraser University, Ontology Project Co-ordinator)
+- **Damion Dooley** (UBC, Lead Ontology Software Developer)
  
 New Leadership work group members are being actively recruited. Interested individuals may self-nominate.
 
