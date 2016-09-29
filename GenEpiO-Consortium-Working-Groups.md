@@ -60,31 +60,26 @@ GenEpiO Editorial working group members can participate in a variety of ways:
             - Source attribution
             - Risk assessment
             - Regional expertise: USA / United Kingdom / Europe / Africa / Asia / Polynesia etc.
-
         - Genomics
-                - Typing and taxonomy
-                - Phylogeny
-                - Evolutionary Surveillance
-                    - Mobile Elements
-                    - Antimicrobial resistance (AMR)
-
+            - Typing and taxonomy
+            - Phylogeny
+            - Evolutionary Surveillance
+                - Mobile Elements
+                - Antimicrobial resistance (AMR)
         - Sample collection
-                - Food sampling and food categorization
-                - Environmental sampling
-                - Anatomical (human, animal and plant) products
-
+            - Food sampling and food categorization
+            - Environmental sampling
+            - Anatomical (human, animal and plant) products
         - Laboratory testing
-                - Sequence data generation
-                - Sequence based tests
-                    - Next-generation sequencing tests
-                - Non-sequence based tests
-                - Quality assurance/control
-                - Bioinformatics parameters (filtering, programs & versions, reference genomes, variant calling)
-
-
-            - Data exchange and reporting
-                - Electronic health records (EHR)
-                - ISO standards
+            - Sequence data generation
+            - Sequence based tests
+                - Next-generation sequencing tests
+            - Non-sequence based tests
+            - Quality assurance/control
+            - Bioinformatics parameters (filtering, programs & versions, reference genomes, variant calling)
+        - Data exchange and reporting
+            - Electronic health records (EHR)
+            - ISO standards
 
 We look forward to having consortium members step forward to be editors in selected areas of interest above (or others we haven't thought of).
 
