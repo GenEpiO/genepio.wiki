@@ -2,6 +2,8 @@ The aim of the GenEpiO Consortium is to take advantage of consortium expertise a
  
 Our proposed organization of the new GenEpiO consortium is substantially inspired by the organizational material of both the OBO Foundry (OBOFoundry.org) and the Ontology for Biomedical Investigations (OBI, OBI-ontology.org).
 
+To apply to the consortium, fill in the [Member Form](https://docs.google.com/forms/d/e/1FAIpQLSe5YLdbRN42lsehHu_EFEya134LsQ5TDRi11oXR8KBftpfoVQ/viewform)
+
 ##GenEpiO Leadership working group
  
 The Leadership group ultimately maintains control of the GenEpiO ontology. It is tasked with:
