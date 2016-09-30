@@ -97,7 +97,7 @@ This form is drawn from the official OBI specification for term entry at: http:/
 
 A request to integrate GenEpiO with (i.e. import) an existing term from another (preferably OBOFoundry) ontology should be carried out as per the instructions described on the issues page above.  Integration is performed according to MIEROT principles of term adoption (see http://purl.obolibrary.org/obo/obi/repository/trunk/docs/papers/MIREOT_ICBO2009/ICBOCameraReady.pdf).  (Currently an OWL format import file for each 3rd party ontology's subset of terms is created manually using the http://ontofox.hegroup.org service which operates on a text file input containing a short list of target term ids.  The OntoFox import files are included in GenEpiO github ontofox_input folder; and the generated OWL files are in the /imports/ folder.)
 
-#Editorial life cycle
+###Editorial life cycle
 
 When a draft entry in GenEpiO has been entered, it will be given a "curation status" state described here: http://obi-ontology.org/page/OBI_Minimal_metadata, which is expected to move towards the "ready for release" status as editing is completed.  No other formal requirements exist here yet.
  
