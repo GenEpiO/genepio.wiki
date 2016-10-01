@@ -28,6 +28,7 @@ To engage public health and research communities and to promote richer genomic m
 ##Participation
 
 Consortium members can participate in GenEpiO development in a number of different ways. Types of participation include: 
+
 1. Providing feedback. Consortium members are encouraged to comment on all aspects of GenEpiO development and uptake.
 1. The submission of new terms. New terms can represent missing fields of information or the standardized values with which to populate fields. Such submissions should include a statement specifying the new term, a suitable definition, example of usage and a reference.
 1. The curation of existing terms. Curation can consist of changes in definitions disambiguating meanings, offering alternative preferred labels (such as synonyms), corrections etc.
