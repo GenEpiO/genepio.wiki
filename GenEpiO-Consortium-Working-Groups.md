@@ -1,4 +1,4 @@
-The aim of the GenEpiO Consortium is to take advantage of consortium expertise and to distribute development among active members. We are expecting a more informal start-up in which participation can be as simple as submitting opinions and recommendations about GenEpiO terms and design by email.  As participation increases we anticipate the following working groups to coalesce, and the content of this document to be refined.
+Ultimately we want to take advantage of consortium expertise and to distribute development among active members. We are expecting a more informal start-up in which participation can be as simple as submitting opinions and recommendations about GenEpiO terms and design by email.  As participation increases we anticipate the following working groups to coalesce, and the content of this document to be refined.
  
 Our proposed organization of the new GenEpiO consortium is substantially inspired by the organizational material of both the OBO Foundry (OBOFoundry.org) and the Ontology for Biomedical Investigations (OBI, OBI-ontology.org).
 
