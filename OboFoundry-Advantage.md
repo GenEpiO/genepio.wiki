@@ -1,4 +1,4 @@
-This piece explains our general motivation for choosing the Web Ontology Language (OWL) format for GenEpiO, and the benefits of operating within the OBOFoundry family of ontologies.
+Our choice of the OWL ontology format and the OBOFoundry framework for GenEpiO stems from the desire to see that our various users and stakeholders – from front-end lab and epidemiology staff, to back-end project managers, system designers, software developers, IT implementers, and ontology maintainers – are all satisfied by GenEpiO's relative simplicity and ease of implementation.  This piece explains our general motivation for choosing the Web Ontology Language (OWL) format for GenEpiO, and the benefits of operating within the OBOFoundry family of ontologies.
 
 ###For implementers and end users
 
