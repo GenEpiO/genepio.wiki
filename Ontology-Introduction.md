@@ -1,5 +1,3 @@
-##Approach
-
 Ontologies are semantic representations of reality, where entities represent universals or classes linked by subtype relations. That is to say, ontologies represent things that exist, and are arranged in hierarchies according specific architectural frameworks. GenEpiO is being built according to the principles of the Open Biomedical Ontologies (OBO) Foundry (http://www.obofoundry.org/), which consists of a community of scientists committed to developing interoperable semantic resources for common use through collaborative development, as a means for co-ordinating best practices. The OBO Foundry specifies the use of common relations (specified by the Basic Formal Ontology, http://www.obofoundry.org/ontology/bfo.html) and syntax, Aristotelian (simplified) definitions and good documentation.
 Ontology development can be summarized in four general steps consisting of the following:
  
