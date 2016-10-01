@@ -1,5 +1,3 @@
-##Consortium Goals
- 
 The aim of the International GenEpiO Consortium is to engage global expertise in order to further develop the Genomic 
 Epidemiology Application Ontology (GenEpiO) in four key areas, Food, Antimicrobial Resistance, Disease Surveillance and 
 Mobile Elements. Using online tools specified by the Lead Development Team, domain experts in different disciplines can 
