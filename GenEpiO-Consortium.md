@@ -1,3 +1,9 @@
+##The GenEpiO Consortium Mission
+          
+To increase the global interoperability of genomic epidemiology contextual information (genomics metadata, lab, clinical and epidemiology data) to support data sharing and integration for foodborne infectious disease surveillance outbreak investigations, as well as other public health activities. To achieve consensus and wide adoption, and to develop GenEpiO according to best practices, the consortium embraces collaborative development and open use/open source technology.
+   
+## Goals
+
 The aim of the International GenEpiO Consortium is to engage global expertise in order to further develop the Genomic 
 Epidemiology Application Ontology (GenEpiO) in four key areas, Food, Antimicrobial Resistance, Disease Surveillance and 
 Mobile Elements. Using online tools specified by the Lead Development Team, domain experts in different disciplines can 
