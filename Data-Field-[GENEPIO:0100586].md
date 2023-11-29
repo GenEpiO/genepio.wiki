@@ -22,7 +22,11 @@ This way we also maintain relationship(s) to dataset descriptions that describe 
 
 # Why can't I just use the concept ID directly?
 
-We chose the approach of having all fields as information content entities so that we can better provided other specification information, we can clearly show when multiple concepts are being described by a single field (usually a consequence of meeting data collection and user needs), so we can provide an intuitive polyhierarchy that allows use to relate different specification fields and their mappings to one another, and to handle the creation of picklist/permissible values that don't all nicely fit within a single domain ontology branch.
+We chose the approach of having all fields as information content entities so that we:
+- Can better provided other specification information
+- Can clearly show when multiple concepts are being described by a single field (usually a consequence of meeting data collection and user needs)
+- Can provide an intuitive polyhierarchy that allows use to relate different specification fields and their mappings to one another
+- and to handle the creation of picklist/permissible values that don't all nicely fit within a single domain ontology branch.
 
 # Data Field Polyhierarchy
 
