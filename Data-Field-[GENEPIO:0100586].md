@@ -26,7 +26,7 @@ We chose the approach of having all fields as information content entities so th
 - Can better provided other specification information
 - Can clearly show when multiple concepts are being described by a single field (usually a consequence of meeting data collection and user needs)
 - Can provide an intuitive polyhierarchy that allows use to relate different specification fields and their mappings to one another
-- Can enable cross mapping with other data standards and specifications (matches: exact, narrow, broad, related, close)
+- Can enable cross mapping with other data standards and specifications ([SSSOM](https://mapping-commons.github.io/sssom/mapping-predicates/) matching: exact, narrow, broad, related, close)
 - and to handle the creation of picklist/permissible values that don't all nicely fit within a single domain ontology branch.
 
 # Data Field Polyhierarchy
