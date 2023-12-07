@@ -1,4 +1,4 @@
-"Minting" refers to the process of actually making and releasing a new term, while "Reservation" refers to reserving an ID for a term that is still in-progress. For a time, we were using these terms interchangeably, so we refer to this as the "Mint / Reservation Protocol" but really there are two different processes at hand.
+"Minting" refers to the process of actually making and releasing a new term, while "Reservation" refers to reserving an ID for a term that is still in-progress. For a time, we were using these terms interchangeably, so we refer to this as the "Mint / Reservation Protocol" but really there are two different processes at hand and what we are discussing are protocols regarding "ID Reservations".
 
 # ID Reservation Protocol
 
