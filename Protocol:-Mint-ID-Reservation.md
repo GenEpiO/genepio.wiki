@@ -7,7 +7,7 @@ https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6A
 
 When one is certain that all the reserved IDs within a tab has been addressed, append "(archive)" to the tab label. Optionally "hide" the tab if the workbook is appearing overly cluttered. **Example:** [`2021 (archive)`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=0&range=A1)
 
-**What if I don't end up needing the ID I reserved?**
+## What if I don't end up needing the ID I reserved?
 - ~~Strikethrough~~ the `ontology ID`.
 - Change the `subset` dropdown to "CANCELLED".
 - Leave a `comment / editor note` about why this ID is no longer reserved.
