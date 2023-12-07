@@ -4,6 +4,10 @@
 
 https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing
 
+
+When one is certain that all the reserved IDs within a tab has been addressed, append "(archive)" to the tab label. Optionally "hide" the tab if the workbook is appearing overly cluttered. **Example:** [`2021 (archive)`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=0&range=A1)
+
+
 # Planned Obsolescence Protocol
 
 **AKA Temporary Mints / ID Reservations Protocol**
