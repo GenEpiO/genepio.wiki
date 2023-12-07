@@ -7,6 +7,12 @@ https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6A
 
 When one is certain that all the reserved IDs within a tab has been addressed, append "(archive)" to the tab label. Optionally "hide" the tab if the workbook is appearing overly cluttered. **Example:** [`2021 (archive)`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=0&range=A1)
 
+**What if I don't end up needing the ID I reserved?**
+- ~~Strikethrough~~ the `ontology ID`.
+- Leave a `comment / editor note` about why this ID is no longer reserved.
+- You are welcome to leave the other information that was already present for the reservation.
+- Don't worry about the ID going to waste, there are so many IDs available this isn't a significant loss. If we are in desperate need in the future we can run a check for unused IDs and make use of them, but there's no need to both to do so at this time.
+
 
 # Planned Obsolescence Protocol
 
