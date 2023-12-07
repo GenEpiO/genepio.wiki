@@ -12,13 +12,20 @@ ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own
 
 
 ## What if I don't end up needing the ID I reserved?
+
+Provided the ID has not been published anywhere at the time, you can do the following:
+
 - ~~Strikethrough~~ the `ontology ID`.
 - Change the `subset` dropdown to "CANCELLED".
 - Leave a `comment / editor note` about why this ID is no longer reserved.
 - You are welcome to leave the other information that was already present for the reservation.
 - Don't worry about the ID going to waste, there are so many IDs available this isn't a significant loss. If we are in desperate need in the future we can run a check for unused IDs and make use of them, but there's no need to both to do so at this time.
 
-## Checking Curation Status and Archiving Tabs
+If the _**ID has already been published somewhere and thus gone into use**_ you MUST still merge the ID into GenEpiO and then complete the [Obsolescence and Deprecation Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Obsolescence-and-Deprecation-(to%E2%80%90do)).
+
+## Checking ID Statuses (In-Progress)
+
+It's important to make sure that the IDs that have been reserved (and possibly gone out for use in a specification or other application) are ACTUALLY curated and attended to.
 
 ## Archiving
 
