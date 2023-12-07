@@ -9,6 +9,7 @@ When one is certain that all the reserved IDs within a tab has been addressed, a
 
 **What if I don't end up needing the ID I reserved?**
 - ~~Strikethrough~~ the `ontology ID`.
+- Change the `subset` dropdown to "CANCELLED".
 - Leave a `comment / editor note` about why this ID is no longer reserved.
 - You are welcome to leave the other information that was already present for the reservation.
 - Don't worry about the ID going to waste, there are so many IDs available this isn't a significant loss. If we are in desperate need in the future we can run a check for unused IDs and make use of them, but there's no need to both to do so at this time.
