@@ -9,6 +9,17 @@ ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own
 1) Go to the current `<Year>` tab in the [`GENEPIO_Term ID Reservations`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing) gSheet workbook.
 
 
+## What to do if there are no more IDs in the `<Year>` tab?
+
+That's not a problem, just go to the end of the `IRI` column and select several sequential cells.
+
+![IRI sequential cell selection](https://github.com/GenEpiO/genepio/assets/48695054/e68067f7-e34c-4e02-bb41-993dcef1ebd8)
+
+Select and hold the blue dot that appears in the bottom right corner of your selection, then drag down the column for several rows and new IDs will be generated in sequence. Add as many as you need, provided you don't go beyond the limit of the "RESERVED FOR MINTS" range (<=GENEPIO:299999). If you reach this limit consult a GenEpiO lead on adding a new range.
+
+![IRI sequential cell selection drag down](https://github.com/GenEpiO/genepio/assets/48695054/d4f9496d-91c1-428f-822f-40b23397251e)
+
+![IRI sequential cell new rows of values added to sequence](https://github.com/GenEpiO/genepio/assets/48695054/f5b986a6-3036-4fe3-a000-b0654d16ff2b)
 
 
 ## What if I don't end up needing the ID I reserved?
