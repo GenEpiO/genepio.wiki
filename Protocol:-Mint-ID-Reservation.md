@@ -34,7 +34,7 @@ GENEPIO is an application ontology, and consequently curators often have to requ
 - In this scenario we can still mint new temporary GENEPIO terms, but we will not replace the IDs in the specification applications, instead we'll include them in the GENEPIO version as an `alternative label` annotation. We use `alternative label` because this will result in search "hits" on ontology look-up services like [OLS](https://www.ebi.ac.uk/ols4/) and [Ontobee](https://ontobee.org/).
 - Also, all other annotations will ideally be exactly as requested in the target ontology submission, even if it isn't exactly how we normally ontologize GENEPIO terms as the temporary GENEPIO version should be in alignment with the target ontologies submission preferences.
 
-## Protocol
+## Protocol (in-progress)
 
 
 
