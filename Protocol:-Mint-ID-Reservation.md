@@ -9,7 +9,9 @@ ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own
 1) Go to the current `<Year>` tab in the [`GENEPIO_Term ID Reservations`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing) gSheet workbook.
 2) Fill in a row with an open ID (i.e. now other cells in the row have been occupied).
 3) Fill in the required and (ideally) the other columns for your row, (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
-4) Don't forget about your reserved terms!
+4) When curating your reserved ID(s), don't forget to include the `reservation date` as an `editor note` annotation conveying "Drafted <YYYY-MM-DD>" as this information can be valuable for future reference.
+
+**Note:** If you're only reserving the ID for a temporary GENEPIO term, that is expected to be rehomed in another ontology, follow the [Planned Obsolescence Protocol](Planned Obsolescence Protocol) below.
 
 ## What to do if there are no more IDs in the `<Year>` tab?
 
@@ -66,8 +68,10 @@ GENEPIO is an application ontology, and consequently curators often have to requ
 
 ## Protocol (in-progress)
 
-
-Term reservation sheet - if known, in the `OTHER Submission Request (URL)` column include a link to the term submission request in the target ontology.
+1) Go to the current `<Year>` tab in the [`GENEPIO_Term ID Reservations`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing) gSheet workbook.
+2) Fill in a row with an open ID (i.e. now other cells in the row have been occupied).
+3) Fill in the required and other relevant columns (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
+  - If known, in the `OTHER Submission Request (URL)` column include a link to the term submission request in the target ontology.
 
 
 `editor note`
