@@ -65,6 +65,8 @@ GENEPIO is an application ontology, and consequently curators often have to requ
 ## Protocol (in-progress)
 
 
+Term reservation sheet - if known, in the `OTHER Submission Request (URL)` column include a link to the term submission request in the target ontology.
+
 
 `editor note`
 
