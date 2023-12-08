@@ -1,1 +1,3 @@
 ...
+
+- import the terms before deprecating
