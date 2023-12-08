@@ -1,6 +1,6 @@
 "Minting" refers to the process of actually making and releasing a new term, while "Reservation" refers to reserving an ID for a term that is still in-progress. For a time, we were using these terms interchangeably, so we refer to this as the "Mint / Reservation Protocol" but really there are two different processes at hand and what we are discussing are protocols regarding "ID Reservations".
 
-# ID Reservation Protocol (in-progress)
+# ID Reservation Protocol
 
 ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own range to work with when editing manually (i.e. within Protégé). These ranges are less convenient when using ROBOT tables as then you have to make sure to update your Protégé range so that you don't accidently reuse identifiers (because Protégé won't know they are otherwise used). To avoid this scenario, we have a "RESERVED FOR MINTS" range (described in the [`GENEPIO_TERM ID Reservations > README`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=198013327&range=A6) tab) that is dedicated to term ID reservations for automation purposes, or in some cases quick reservation times to meet a project deadline. If you are wanting your own range, create a new ID range for yourself with genepio-idranges.owl with a subset of the "unassigned" range (e.g. 100000 values); don't forget to also add these changes to the "ID ranges" table on this worksheet. Recommend you double check with the CIDGOH GenEpiO team before proceeding.				
 
@@ -9,8 +9,8 @@ ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own
 1) Go to the current `<Year>` tab in the [`GENEPIO_Term ID Reservations`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing) gSheet workbook.
 2) Fill in a row with an open ID (i.e. now other cells in the row have been occupied).
 3) Fill in the required and (ideally) the other columns for your row, (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
-4) When curating your reserved ID(s), don't forget to include the `reservation date` as an `editor note` annotation conveying "Drafted <YYYY-MM-DD>" as this information can be valuable for future reference.
-5) Ideally, prepare a curation table 
+4) When curating your reserved ID(s), don't forget to include the `reservation date` as an `editor note` annotation conveying `Drafted <YYYY-MM-DD>` as this information can be valuable for future reference.
+5) Ideally, prepare a curation table for your terms sooner rather than later.
 
 **Note:** If you're only reserving the ID for a temporary GENEPIO term, that is expected to be rehomed in another ontology, follow the [Planned Obsolescence Protocol](Planned Obsolescence Protocol) below.
 
@@ -67,17 +67,23 @@ GENEPIO is an application ontology, and consequently curators often have to requ
 - In this scenario we can still mint new temporary GENEPIO terms, but we will not replace the IDs in the specification applications, instead we'll include them in the GENEPIO version as an `alternative label` annotation. We use `alternative label` because this will result in search "hits" on ontology look-up services like [OLS](https://www.ebi.ac.uk/ols4/) and [Ontobee](https://ontobee.org/).
 - Also, all other annotations will ideally be exactly as requested in the target ontology submission, even if it isn't exactly how we normally ontologize GENEPIO terms as the temporary GENEPIO version should be in alignment with the target ontologies submission preferences.
 
-## Protocol (in-progress)
+## Protocol
+
+Ideally, you have already begun drafting term requests for the target ontologies where you're hoping these terms will reside. If not, you may need to revisit this protocol part-way through once you have begin that process.
 
 1) Go to the current `<Year>` tab in the [`GENEPIO_Term ID Reservations`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing) gSheet workbook.
-2) Fill in a row with an open ID (i.e. now other cells in the row have been occupied).
+2) Fill in a row with an open ID (i.e. no other cells in the row have been occupied).
 3) Fill in the required and other relevant columns (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
-  - If known, in the `OTHER Submission Request (URL)` column include a link to the term submission request in the target ontology.
+   - When known, in the `OTHER Submission Request (URL)` column include a link to the term submission request in the target ontology.
+4) List your reference IDs in the appropriate rows of the [`Target Ontology Submissions Tracker`](https://drive.google.com/drive/folders/1V4LOyqnuPkC1VYO2ERJB2apk0sOFv6AF?usp=drive_link) - make sure these GENEPIO IDs remain associated with the requested terms as they move through the `draft`, `submission`, and `published` stages.
+5) While awaiting publication, copy your term request information over to the appropriate tab of the ['GENEPIO_ROBOT Temporary Tables'](https://docs.google.com/spreadsheets/d/1YyOUUQdaLyvwqcEb1prTHTPru9jtW06QMdfUnm7K_wM/edit?usp=drive_link) workbook.
+   - Be sure to review the README and LEGEND guidance on using this worksheet and only include information matching the columns present in the relevant tab(s).
+   - In these tables, the active ID will the GENEPIO ID and the target ontology ID should be present as an `alternative label` - this to ensure if users search for the target ontology ID, before it has been released by said ontology they will at least find our initial draft version of the term.
+   - Also make an `editor note` indicating something along the lines of ```Planned Obsolescence: this term is a placeholder for a term requested in another ontology. Once the appropriate ontology term is available, this term’s identifier will be obsoleted with a “term replaced by” ID of the other term.```
+6) Update the associated Temporary Term Tables (more info below) in GENEPIO and either update the ontology using ODK and ROBOT or notify another GENEPIO curator so that they can do so for you.
 
+**Submission Requests Published**
 
-`editor note`
+7) Now that the term requests are live in the target ontology, you can proceed with following the [Obsolescence and Deprecation Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Obsolescence-and-Deprecation-(to%E2%80%90do)) for terms within ROBOT tables.
 
-Planned Obsolescence: this term is a placeholder for a term requested in another ontology. Once the appropriate ontology term is available, this term’s identifier will be obsoleted with a “term replaced by” ID of the other term.
-
-
-
+### GENEPIO Temporary Term Tables (in-progress)
