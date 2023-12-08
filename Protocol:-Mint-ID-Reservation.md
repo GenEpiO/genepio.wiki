@@ -4,10 +4,12 @@
 
 ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own range to work with when editing manually (i.e. within Protégé). These ranges are less convenient when using ROBOT tables as then you have to make sure to update your Protégé range so that you don't accidently reuse identifiers (because Protégé won't know they are otherwise used). To avoid this scenario, we have a "RESERVED FOR MINTS" range (described in the [`GENEPIO_TERM ID Reservations > README`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=198013327&range=A6) tab) that is dedicated to term ID reservations for automation purposes, or in some cases quick reservation times to meet a project deadline. If you are wanting your own range, create a new ID range for yourself with genepio-idranges.owl with a subset of the "unassigned" range (e.g. 100000 values); don't forget to also add these changes to the "ID ranges" table on this worksheet. Recommend you double check with the CIDGOH GenEpiO team before proceeding.				
 
-## Protocol (in-progress)
+## Protocol
 
 1) Go to the current `<Year>` tab in the [`GENEPIO_Term ID Reservations`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing) gSheet workbook.
-
+2) Fill in a row with an open ID (i.e. now other cells in the row have been occupied).
+3) Fill in the required and (ideally) the other columns for your row, (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
+4) Don't forget about your reserved terms!
 
 ## What to do if there are no more IDs in the `<Year>` tab?
 
