@@ -10,6 +10,7 @@ ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own
 2) Fill in a row with an open ID (i.e. now other cells in the row have been occupied).
 3) Fill in the required and (ideally) the other columns for your row, (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
 4) When curating your reserved ID(s), don't forget to include the `reservation date` as an `editor note` annotation conveying "Drafted <YYYY-MM-DD>" as this information can be valuable for future reference.
+5) Ideally, prepare a curation table 
 
 **Note:** If you're only reserving the ID for a temporary GENEPIO term, that is expected to be rehomed in another ontology, follow the [Planned Obsolescence Protocol](Planned Obsolescence Protocol) below.
 
