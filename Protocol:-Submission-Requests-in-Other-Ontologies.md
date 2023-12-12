@@ -31,6 +31,9 @@ You can find a template and existing trackers in [`gDrive / ... / CIDGOH Ontolog
   - If the target ontology has multiple templates, make a `draft` tab for all the templates applicable to your request. You don't need to address other templates at this time, but make sure they are mentioned in the `README` tab. For the `published` tab only include the common columns (hopefully they are all at the beginning of the template and in the same order). Example: [`CIDGOH_OBI Submissions`](https://docs.google.com/spreadsheets/d/1SiVgFDy9jOoFIhywvLjYLMBLqJsZ0B9An9170RYpQRM/edit?usp=drive_link).
 
 
+## Step 2) Draft Your Terms
+
+
 
 
 ## Reporting
