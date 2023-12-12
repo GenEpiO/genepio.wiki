@@ -4,9 +4,16 @@ As an application ontology, GenEpiO's domain is smaller than many ontologies and
 
 **Adjust your curation process to meet the expectations/guidance of the ontology you are targeting your submissions to. If no guidance is provided you can then use the default CIDGOH approach, but understand that they may not want to use all the annotations you request and whether this impacts the ontology you request your terms in.**
 
-## Submission Request Tracker Tabs & Workflow
+## Tracker Tabs & Workflow
 
-### Tabs
+| Tab | About |
+| --- | --- |
+| `README` | Required reading before proceeding with using this document. |
+| `LEGEND` | Legend of annotation headers and ROBOT commands, providing descriptions and guidance. |
+| `draft` | Terms that are being "drafted" for submission. They are still being curated/discussed within the CIDGOH ontology team. Formatted in the preferred ROBOT template of the target ontology OR the default CIDGOH ROBOT template. |
+| `submitted` | Submissions, usually via GitHub issues or pull requests, that are in process. This tab is for information relevant to CIDGOH about the request, not the actual list of submitted terms. To make it less confusing for the target ontology, batches of requests should have their own tab in the workbook. |
+| `published` | A list of all terms, in their final published form, accepted by the target ontology. |
+| `<submission>` | Individual submission ROBOT tables for batch requests. |
 
 
 
