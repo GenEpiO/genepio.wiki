@@ -4,7 +4,7 @@ As an application ontology, GenEpiO's domain is smaller than many ontologies and
 
 **Adjust your curation process to meet the expectations/guidance of the ontology you are targeting your submissions to. If no guidance is provided you can then use the default CIDGOH approach, but understand that they may not want to use all the annotations you request and whether this impacts the ontology you request your terms in.**
 
-## Tracker Tabs & Workflow
+## Tracker Tabs
 
 | Tab | About |
 | --- | --- |
@@ -16,14 +16,13 @@ As an application ontology, GenEpiO's domain is smaller than many ontologies and
 | `<submission>` | Individual submission ROBOT tables for batch requests. |
 
 
-
 ## Step 1) Find the Appropriate CIDGOH Submission Tracker
 
 You can find a template and existing trackers in [`gDrive / ... / CIDGOH Ontology Documents / Submission Requests`](https://drive.google.com/drive/folders/1V4LOyqnuPkC1VYO2ERJB2apk0sOFv6AF?usp=sharing). If you don't have access to this folder please ask for assistance in CIDGOH SLACK `#onto_curation` or `#oc-or`.
 
 ![image](https://github.com/GenEpiO/genepio/assets/48695054/e97b0dd6-d538-48eb-9e18-f653d786f631)
 
-**If a tracker already exist for the ontology** you are requesting in, proceed to that workbook and review the `README` and `LEGEND` tabs before proceeding.
+**If a tracker already exists for the ontology** you are requesting in, proceed to that workbook and review the `README` and `LEGEND` tabs before proceeding.
 
 ![submission-requests_readme-legend drawio](https://github.com/GenEpiO/genepio/assets/48695054/88e0d0e5-653d-4952-8a5a-785a9e4445bd)
 
@@ -69,7 +68,7 @@ Occasionally follow-up on your submission request to respond to target ontology 
 
 ![submission-request_published drawio](https://github.com/GenEpiO/genepio/assets/48695054/c24a5ea7-270b-49c1-85a2-70a813e69489)
 
-Copy over your submission info to the `published` tab, making sure to align to the columns such that you skip copying into the new `Reported` column (Note: if your tracker has multiple `draft` templates you will only want to take values for the columns that are present in the `published` tab). 
+Copy over your submission info to the `published` tab, making sure to align to the columns such that you skip copying into the new `Reported` column (Note: if your tracker has multiple `draft` templates you will only want to take values for the columns that are present in the `published` tab). Indicated the `Reported` column values as "FALSE" for new terms or "UPDATED" for changed terms.
 
 Append "published" to your `<submission>` tab (e.g. `I#1467 (published)`) and then hide it.
 
@@ -77,8 +76,14 @@ Go to the submission row in the `submitted` tab and change the status to `Publis
 
 Double check the information in the `published` tab against the final release, updating it to reflect the changes the target ontology made.
 
-### 4.2) Import the published terms
+### 5.2) Import the published terms
 
-Import into the intended recipient CIDGOH ontology (recorded in the `submitted` tab) and update any relevant resources (e.g. if for a specification the appropriate reference guides / templates).  
+Import the published terms into the intended recipient CIDGOH ontology (recorded in the `submitted` tab) and update any relevant resources (e.g. if for a specification the appropriate reference guides and templates).  
 
-### Reporting
+### 5.3) Report
+
+Go review the `README` tab and go to the current year tab for [`CIDGOH_Ontology Reporting`](https://docs.google.com/spreadsheets/d/1hKupgYUUrDchpbe8nJpNQ6rY0nvZOVsZrI8Wd3evbrc/edit?usp=sharing).
+
+Add a new row, being sure to address the term request counts as both `New Terms in other ontologies` and `New imported terms`. If any of the terms were to deprecate existing terms, instead add the count to `rehomed terms`.
+
+Once complete, go back to the submission tracker `published` tab and update the `Reported` status column to "TRUE".
