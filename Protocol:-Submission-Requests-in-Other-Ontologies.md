@@ -92,7 +92,7 @@ Once complete, go back to the submission tracker `published` tab and update the 
 
 _**IF APPLICABLE**_
 
-If there are GenEpiO IDs in the `CIDGOH IDs` column, that is an indicator that the publication of these term(s0 are intended to replace existing term(s) in GenEpiO.
+If there are GenEpiO IDs in the `CIDGOH IDs` column, that is an indicator that the publication of these term(s) are intended to replace existing term(s) in GenEpiO.
 
 **Scenario 1) Deprecating an existing term in GENEPIO that wasn't originally intended to be deprecated**, in which case proceed with the standard [Obsolescence and Deprecation Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Obsolescence-and-Deprecation-(to%E2%80%90do)).
 
