@@ -78,7 +78,7 @@ Double check the information in the `published` tab against the final release, u
 
 ### 5.2) Import the published terms
 
-Import the published terms into the intended recipient CIDGOH ontology (recorded in the `submitted` tab) and update any relevant resources (e.g. if for a specification the appropriate reference guides and templates).  
+Import the published terms, or at least make a issue request to import said terms, into the intended recipient CIDGOH ontology (recorded in the `submitted` tab) and update any relevant resources (e.g. if for a specification the appropriate reference guides and templates).  
 
 ### 5.3) Report
 
