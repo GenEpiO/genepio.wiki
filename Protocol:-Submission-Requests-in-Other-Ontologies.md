@@ -88,7 +88,9 @@ Add a new row, being sure to address the term request counts as both `New Terms 
 
 Once complete, go back to the submission tracker `published` tab and update the `Reported` status column to "TRUE".
 
-### 5.4) Deprecate GenEpiO Terms (IF APPLICABLE)
+### 5.4) Deprecate GenEpiO Terms
+
+_**IF APPLICABLE**_
 
 If there are GenEpiO IDs in the `CIDGOH IDs` column, that is an indicator that the publication of these term(s0 are intended to replace existing term(s) in GenEpiO.
 
