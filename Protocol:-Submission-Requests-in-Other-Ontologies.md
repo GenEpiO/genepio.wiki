@@ -87,3 +87,11 @@ Go review the `README` tab and go to the current year tab for [`CIDGOH_Ontology 
 Add a new row, being sure to address the term request counts as both `New Terms in other ontologies` and `New imported terms`. If any of the terms were to deprecate existing terms, instead add the count to `rehomed terms`.
 
 Once complete, go back to the submission tracker `published` tab and update the `Reported` status column to "TRUE".
+
+### 5.4) Deprecate GenEpiO Terms (IF APPLICABLE)
+
+If there are GenEpiO IDs in the `CIDGOH IDs` column, that is an indicator that the publication of these term(s0 are intended to replace existing term(s) in GenEpiO.
+
+**Scenario 1) Deprecating an existing term in GENEPIO that wasn't originally intended to be deprecated**, in which case proceed with the standard [Obsolescence and Deprecation Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Obsolescence-and-Deprecation-(to%E2%80%90do)).
+
+**Scenario 2) Deprecating temporary GenEpiO IDs that were minted as placeholders while awaiting the release of the terms in the target ontology**, in which case proceed with [Planned Obsolescence Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Planned-Obsolescence).
