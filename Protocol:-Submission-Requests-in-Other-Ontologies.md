@@ -56,7 +56,7 @@ Review the `README > <submission> tab Guidance`.
 
 Create a new `<submission>` tab with a copy of the columns from the `draft` tab. Add in the rows (we recommend no more than 10) for your submission, and then proceed to make your submission request - relabeling the tab with the corresponding GitHub request info (I = Issue, PR = Pull Request, # = Number; e.g. Issue Request #1467 can be labelled as `I#1467`).
 
-Fill add in any remaining information to your submission row in the `submitted` tab.
+Fill add in any remaining information to your submission row in the `submitted` tab and then delete the terms from the `draft` tab. We don't want to leave submitted terms in draft to avoid them ending up in multiple submissions.
 
 ## Step 4) Respond to Feedback
 
