@@ -94,6 +94,6 @@ _**IF APPLICABLE**_
 
 If there are GenEpiO IDs in the `CIDGOH IDs` column, that is an indicator that the publication of these term(s) are intended to replace existing term(s) in GenEpiO.
 
-**Scenario 1) Deprecating an existing term in GENEPIO that wasn't originally intended to be deprecated**, in which case proceed with the standard [Obsolescence and Deprecation Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Obsolescence-and-Deprecation-(to%E2%80%90do)).
+- **Scenario 1) Deprecating an existing term in GENEPIO that wasn't originally intended to be deprecated**, in which case proceed with the standard [Obsolescence and Deprecation Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Obsolescence-and-Deprecation-(to%E2%80%90do)).
 
-**Scenario 2) Deprecating temporary GenEpiO IDs that were minted as placeholders while awaiting the release of the terms in the target ontology**, in which case proceed with [Planned Obsolescence Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Planned-Obsolescence).
+- **Scenario 2) Deprecating temporary GenEpiO IDs that were minted as placeholders while awaiting the release of the terms in the target ontology**, in which case proceed with [Planned Obsolescence Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Planned-Obsolescence).
