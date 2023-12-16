@@ -13,6 +13,7 @@ _Edit and sometimes event comment access is limited to CIDGOH developers and cur
   - For recording metrics used for stakeholder reports.
 - [**`GENEPIO_Term ID Reservations`**](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing)
   - For tracking IDs reserved for early drafted terms and/or automated curation work.
+  - Includes list of curation GenEpiO ID ranges (double check [genepio-idranges.owl](https://github.com/GenEpiO/genepio/blob/master/src/ontology/genepio-idranges.owl) for most up-to-date list).
 - [**`Submission Requests`**](https://drive.google.com/drive/folders/1V4LOyqnuPkC1VYO2ERJB2apk0sOFv6AF?usp=drive_link)
   - `CIDGOH_ECTO Submissions` = Environmental conditions, treatments and exposures ontology (ECTO)
   - [`CIDGOH_ENVO Submissions`](https://docs.google.com/spreadsheets/d/1bL3cHpHHuk3RrO7QFiL5poi82RKElMJFz_gczIqR-5A/edit?usp=drive_link) = Environment Ontology (ENVO)
