@@ -4,12 +4,6 @@
 
 Term deprecation is an important part of the OBO Foundry principle "Documentation (principle 8)". It is a means of "retiring" obsolete terms in a manner that doesn't leave users who depend on the resource without an alternative. More on term deprecation/obsolescence in [GenEpiO Wiki: Specification Deprecation & Normalizing IDs](https://github.com/GenEpiO/genepio/wiki/Specification-Deprecation-&-Normalizing-IDs).
 
-# When?
-
-When should a term be rendered obsolete? Example scenarios:
-
-- 
-
 # Protocol
 
 This can be done manually or using the CIDGOH [`ROBOT Obsolete`](https://docs.google.com/spreadsheets/d/1D5ARqwrH116pS-Z9v9UQHhcVct_iz3W0i2DV8hcRUQo/edit#gid=904688657&range=A1) template.
