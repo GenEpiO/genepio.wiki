@@ -39,5 +39,3 @@ Ideally, you have already begun drafting term requests for the target ontologies
 7) Now that the term requests are live in the target ontology, you can proceed with following the [Obsolescence and Deprecation Protocol](https://github.com/GenEpiO/genepio/wiki/Protocol:-Obsolescence-and-Deprecation-(to%E2%80%90do)) for terms within ROBOT tables.
 
 **Note:** Don't forget to complete the appropriate [`Submission Tracker`](https://drive.google.com/drive/folders/1V4LOyqnuPkC1VYO2ERJB2apk0sOFv6AF?usp=drive_link) process by copying your `submitted` terms to the `published` tab.
-
-### GENEPIO Temporary Term Tables (in-progress)
