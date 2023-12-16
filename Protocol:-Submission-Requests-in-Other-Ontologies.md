@@ -1,3 +1,7 @@
+**Author:** Rhiannon Cameron [[0000-0002-9578-0788](http://orcid.org/0000-0002-9578-0788)]
+
+---
+
 As an application ontology, GenEpiO's domain is smaller than many ontologies and often requires terms that overlap other domain ontologies in order to meet application needs. As a result of this, requests in other ontologies are a frequent endeavor and the CIDGOH team has developed processes for how to approach new / change term submission requests in other ontologies.
 
 ## Rule-of-Thumb
