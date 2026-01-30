@@ -6,15 +6,19 @@
 
 # ID Reservation Protocol
 
-ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own range to work with when editing manually (i.e. within Protégé). These ranges are less convenient when using ROBOT tables as then you have to make sure to update your Protégé range so that you don't accidently reuse identifiers (because Protégé won't know they are otherwise used). To avoid this scenario, we have a "RESERVED FOR MINTS" range (described in the [`GENEPIO_TERM ID Reservations > README`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=198013327&range=A6) tab) that is dedicated to term ID reservations for automation purposes, or in some cases quick reservation times to meet a project deadline. If you are wanting your own range, create a new ID range for yourself with genepio-idranges.owl with a subset of the "unassigned" range (e.g. 100000 values); don't forget to also add these changes to the "ID ranges" table on this worksheet. Recommend you double check with the CIDGOH GenEpiO team before proceeding.				
+## ID Ranges
+
+ID ranges are managed in "genepio-idranges.owl". Curators are assigned their own range to work with when editing manually (i.e. within Protégé). These ranges are less convenient when using ROBOT tables as then you have to make sure to update your Protégé range so that you don't accidently reuse identifiers (because Protégé won't know they are otherwise used). To avoid this scenario, we have a "RESERVED FOR MINTS" range (described in the [`GENEPIO_TERM ID Reservations > README`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=198013327&range=A6) tab) that is dedicated to term ID reservations for automation purposes, or in some cases quick reservation times to meet a project deadline. If you are wanting your own range, create a new ID range for yourself with genepio-idranges.owl with a subset of the "unassigned" range (e.g. 100000 values); don't forget to also add these changes to the "ID ranges" table on this worksheet. We recommend you double check with the CIDGOH GenEpiO team before proceeding.				
 
 ## Protocol
 
 1) Go to the current `<Year>` tab in the [`GENEPIO_Term ID Reservations`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?usp=sharing) gSheet workbook.
-2) Fill in a row with an open ID (i.e. now other cells in the row have been occupied).
-3) Fill in the required and (ideally) the other columns for your row, (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
-4) When curating your reserved ID(s), don't forget to include the `reservation date` as an `editor note` annotation conveying `Drafted <YYYY-MM-DD>` as this information can be valuable for future reference.
-5) Ideally, prepare a curation table for your terms sooner rather than later.
+> _If there isn't a tab yet for the current year, make a new one using the same headers as in the previous. Then copy over and/or generate at least 20 unused IDs that continue the unused ID range. You will also want to lock the previous years tab to warn people against editing it._
+2) Fill in a row with an open ID (i.e., no cells in the row have been occupied other than the ID).
+3) Fill in the required and (ideally) optional columns for your row, (see the [`LEGEND`](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit#gid=1147804714&range=A1) tab for information on how to do this).
+  * 
+4) When curating your reserved ID(s), try to include the `reservation date` as an `editor note` annotation conveying `Drafted <YYYY-MM-DD>` as this information can be valuable for future reference.
+5) Ideally, prepare a curation table for your terms sooner rather than later and be clear whose responsibility it is to curate them; by default the individual who created them are expected to curate them.
 
 **Note:** If you're only reserving the ID for a temporary GENEPIO term, that is expected to be rehomed in another ontology, follow the [Planned Obsolescence Protocol](Planned Obsolescence Protocol) below.
 
