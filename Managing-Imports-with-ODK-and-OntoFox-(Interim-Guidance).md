@@ -11,9 +11,7 @@ How to tell? Run the make target; the --create-dirs output shows which directory
 For imports handled by ODK, we rely on the ODK workflow (ROBOT‑based) to: fetch upstream ontology release artifacts, extract/import only the terms we use (seed signatures), materialize the /imports/<SOURCE>-imports.owl files, and keep provenance metadata consistent.
 
 **Currently managed by ODK:**
-* CHEBI
-* RO (Relation Ontology)
-* NCBITaxon
+* OBI
 
 You should not run OntoFox or edit OntoFox files for these sources. Some of ODK managed imports have OntoFox file artifacts that will remain until we are confident they are not longer needed as backup.
 
