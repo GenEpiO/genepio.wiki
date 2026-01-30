@@ -2,9 +2,9 @@ We are in a transition period where some imports are managed via the **OBO Devel
 
 # TLDR
 
-Managed by ODK now: CHEBI, RO, NCBITaxon (and any other imports explicitly listed in our ODK configuration).
-Still using OntoFox: “General imports” and any source not yet declared in the ODK imports.yml or equivalent ODK config (genepio-odk.yaml).
-How to tell? Run the make target; the --create-dirs output shows which directory trees ODK is creating/refreshing (ODK-managed) vs. which are left untouched (likely OntoFox-managed).
+Managed by ODK now: OBI (and any other imports explicitly listed in our ODK configuration).
+We are still using OntoFox for “General imports” and any source not yet declared in the ODK imports.yml or equivalent ODK config (genepio-odk.yaml).
+How to tell? Run the make target; the `--create-dirs` output shows which directory trees ODK is creating/refreshing (ODK-managed) vs. which are left untouched (likely OntoFox-managed).
 
 **What “Managed by ODK” Means**
 
