@@ -81,7 +81,7 @@ genepio\src\ontology\imports\general_ontofox.txt
 http://purl.obolibrary.org/obo/NCIT_C17828 # Biological Process
 ```
 
-3. **Declare `subClassOf http://purl.obolibrary.org/obo/<IRI>` in the line underneath the class.** Example:
+3. **Declare `subClassOf http://purl.obolibrary.org/obo/<CURIE>` in the line underneath the class.** Example:
 ```
 http://purl.obolibrary.org/obo/NCIT_C17828 # Biological Process
 subClassOf http://purl.obolibrary.org/obo/BFO_0000015 # process
