@@ -63,13 +63,13 @@ sh run.sh make refresh
 sh run.sh make refresh-chebi
 ```
 
-## Importing Non-OBOF Compliant Ontologies
+# Hierarchy Realignment of Non-OBOF Compliant Ontologies
 
 **RULE: Align Imported Terms to OBO/COB Hierarchies** 
 
 For now we currently allow the import of some non-OBO Foundry compliant ontologies into GENEPIO. Whether to continue this practice is actively being discussed, but for the time being the rule is that we don't import terms in their native hierarchy and instead fit them or their lower level branches into the appropriate OBO/COB hierarchy in GENEPIO.
 
-### Hierarchy Realignment using OntoFox
+## OntoFox
 
 1. **Open the `<ontology>_ontofox.txt` import file for the class you are realigning.** Example:
 ```
@@ -89,7 +89,7 @@ subClassOf http://purl.obolibrary.org/obo/BFO_0000015 # process
 
 4. **Refresh imports.**
 
-### Hierarchy Realignment using ODK
+## ODK
 
 _[Under Construction]_
 
