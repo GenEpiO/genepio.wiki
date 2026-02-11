@@ -61,3 +61,12 @@ docker ps -a
 > Example output: 
 > <br /> CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
 > <br /> 055a17a85efa   obolibrary/odkfull   "/usr/local/sbin/odk…"   5 minutes ago   Up 5 minutes             happy_gauss
+
+# Running ODK
+
+1. Change your directory to the location of `run.sh`; in GENEPIO that would be `src/ontology`.
+
+`MacOS/Linux` Example:
+```
+cd ~/Documents/GitHub/genepio/src/ontology
+```
