@@ -32,7 +32,7 @@ docker –-version
 
 **Terminal**
 
-[under construction - Damion has notes in foodon]
+[under construction - Damion has notes in foodon https://github.com/FoodOntology/foodon/wiki]
 
 ## Installing and Updating ODK
 
@@ -92,6 +92,28 @@ If you've gotten this far, congratulations! Now you can use ODK to invoke tools 
 
 ## Rebuild GENEPIO
 
-To rebuild/remake/refresh GENEPIO
+To rebuild/remake/refresh GENEPIO is to update any import files, based on their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)), and regenerate `src/ontology/genepio.owl`. 
 
-1. 
+1. **Rebuild GENEPIO** (via `src/ontology/run.sh`):
+
+`MacOS/Linux`
+```
+sh run.sh make
+```
+ 
+
+## ROBOT Commands
+
+The general format for executing ROBOT commands using ODK (via `src/ontology/run.sh`) is shown below. For more information on the ROBOT tool and the commands it can perform, go to: https://robot.obolibrary.org. Additional guidance and tutorials are also available in the [OBO Academy OBook](https://oboacademy.github.io/obook/) under "Tutorials" > "Ontology Pipelines - ODK, ROBOT, etc".
+
+`MacOS/Linux`
+```
+sh run.sh robot [ROBOT COMMANDS HERE]
+```
+
+EXAMPLE:
+```
+sh run.sh robot export --input genepio.owl --header "ID|LABEL|SYNONYMS" --export genepio_terms.csv
+```
+
+For more GENEPIO specific curation examples go to [WIKI LINK HERE].
