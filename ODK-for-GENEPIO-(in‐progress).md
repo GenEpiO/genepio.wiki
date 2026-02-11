@@ -89,22 +89,43 @@ sh run.sh robot --version
 
 If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
 
-
 ## Rebuild GENEPIO
 
-To rebuild/remake/refresh GENEPIO is to update any import files, based on their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)), and regenerate `src/ontology/genepio.owl`. 
+To rebuild/remake/refresh GENEPIO is to update any import files, based on their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)), and regenerate `src/ontology/genepio.owl`. The following is based on running `src/ontology/run.sh`.
 
-1. **Rebuild GENEPIO** (via `src/ontology/run.sh`):
+1. **Rebuild GENEPIO**:
 
 `MacOS/Linux`
 ```
 sh run.sh make
 ```
- 
+
+## Prepare Release
+
+To run the entire automated ODK release pipeline. This assembles, builds, and reasons over ontology components before copying the release files to the top-level directory.
+
+- **Make a new GENEPIO release, including refreshing imports**:
+
+`MacOS/Linux`
+```
+sh run.sh make prepare_release
+```
+
+- **Make a new GENEPIO release, without refreshing imports**:
+`MacOS/Linux`
+```
+sh run.sh make IMP=false prepare_release
+```
+
+
+`MacOS/Linux`
+```
+sh run.sh make prepare_release
+```
 
 ## ROBOT Commands
 
-The general format for executing ROBOT commands using ODK (via `src/ontology/run.sh`) is shown below. For more information on the ROBOT tool and the commands it can perform, go to: https://robot.obolibrary.org. Additional guidance and tutorials are also available in the [OBO Academy OBook](https://oboacademy.github.io/obook/) under "Tutorials" > "Ontology Pipelines - ODK, ROBOT, etc".
+The general format for executing ROBOT commands using ODK (via `src/ontology/run.sh`) is shown below. **For more GENEPIO specific curation examples go to [WIKI LINK HERE].** For more information on the ROBOT tool and the commands it can perform, go to: https://robot.obolibrary.org. Additional guidance and tutorials are also available in the [OBO Academy OBook](https://oboacademy.github.io/obook/) under "Tutorials" > "Ontology Pipelines - ODK, ROBOT, etc".
 
 `MacOS/Linux`
 ```
@@ -116,4 +137,55 @@ EXAMPLE:
 sh run.sh robot export --input genepio.owl --header "ID|LABEL|SYNONYMS" --export genepio_terms.csv
 ```
 
-For more GENEPIO specific curation examples go to [WIKI LINK HERE].
+# [Makefile](https://github.com/GenEpiO/genepio/blob/master/src/ontology/Makefile) Command Reference
+
+The command reference from `genepio/src/ontology/Makefile`
+
+```
+Core commands:
+* prepare_release:	Run the entire release pipeline. Use make IMP=false prepare_release to avoid rerunning the imports
+* prepare_release_fast:	Run the entire release pipeline without refreshing imports, recreating components or recompiling patterns.
+* update_repo:		Update the ODK repository setup using the config file genepio-odk.yaml
+* test:			Running all validation tests
+* test_fast:		Runs the test suite, but without updating imports or components
+* odkversion:		Show the current version of the ODK Makefile and ROBOT.
+* clean:		Delete all temporary files
+* help:			Print ODK Usage information
+* public_release:	Uploads the release file to a release management system, such as GitHub releases. Must be configured.
+
+
+Imports management:
+* refresh-imports:			Refresh all imports and mirrors.
+* recreate-components:			Recreate all components.
+* no-mirror-refresh-imports:		Refresh all imports without downloading mirrors.
+* refresh-imports-excluding-large:	Refresh all imports and mirrors, but skipping the ones labelled as 'is_large'.
+* refresh-%:				Refresh a single import, i.e. refresh-go will refresh 'imports/go_import.owl'.
+* no-mirror-refresh-%:			Refresh a single import without updating the mirror, i.e. refresh-go will refresh 'imports/go_import.owl'.
+* mirror-%:				Refresh a single mirror.
+
+Editor utilities:
+* validate_idranges:	Make sure your ID ranges file is formatted correctly
+* normalize_src:	Load and save your genepio-edit file after you to make sure its serialised correctly
+* explain_unsat:	If you have unsatisfiable classes, this command will create a markdown file (tmp/explain_unsat.md) which will explain all your unsatisfiable classes
+* validate-all-tsv:	Check all your tsv files for possible problems in syntax. Use ALL_TSV_FILES variable to list files
+* validate-tsv:		Check a tsv file for syntactic problems with tsvalid. Use TSV variable to pass filepath, e.g. make TSV=../my.tsv validate-tsv.
+* release_diff:	Create a diff between the current release and the new release
+
+Additional build commands (advanced users)
+* all:			Run the entire pipeline (like prepare_release), but without copying the release files to the release directory.
+* all_subsets:		Build all subsets
+* custom_reports:	Generate all custom sparql reports you have configured in your genepio-odk.yaml file.
+* all_assets:		Build all assets
+* show_assets:		Print a list of all assets that would be build by the release pipeline
+* all_mappings:		Update all SSSOM mapping sets
+
+Additional QC commands (advanced users)
+* robot_reports:	Run all configured ROBOT reports
+* validate_profile_%:	Run an OWL2 DL profile validation check, for example validate_profile_genepio-edit.owl.
+* reason_test: Run a basic reasoning test
+
+Examples: 
+* sh run.sh make IMP=false prepare_release
+* sh run.sh make update_repo
+* sh run.sh make test
+```
