@@ -67,9 +67,31 @@ docker ps -a
 
 # Running ODK
 
-1. Change your directory to the location of `run.sh`; in GENEPIO that would be `src/ontology`.
+To run ODK in GENEPIO we will be using `run.sh` (also know as `odk.sh`), the wrapper script shipped with ODK ontology update. The wrapper script is used to invoke ODK via docker; i.e., we aren't entering the container ourselves we terminal, we are using `run.sh` to manage the input, output, and tool calls to the container. Consequently, the container will appear inactive unless you are running the wrapper script.
 
-`MacOS/Linux` Example:
+1. **Change your directory to the location of `run.sh`**; in GENEPIO that would be `src/ontology`. Example:
+
+`MacOS/Linux`
 ```
 cd ~/Documents/GitHub/genepio/src/ontology
 ```
+
+2. **Check `run.sh` is working.** Example:
+
+`MacOS/Linux`
+```
+sh run.sh robot --version
+```
+> Example output: 
+> <br /> ROBOT version 1.9.8
+
+3. **Use `sh run.sh [TOOL COMMANDS]`.** 
+
+If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
+
+
+## Rebuild GENEPIO
+
+To rebuild/remake/refresh GENEPIO
+
+1. 
