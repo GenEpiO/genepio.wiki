@@ -1,0 +1,51 @@
+_Note: If you’re using a different operating system and identifier OS‑specific steps that aren’t covered here, please share those so we can help future users in the same situation. Command line inputs are preceded by the operating system they have been tested on (E.g._ `MacOS/Linux` _and/or_ `Windows` _)._
+
+# Introduction
+“The [Ontology Development Kit (ODK)] is - a toolbox of various ontology related tools such as ROBOT, owltools, dosdp-tools and many more, bundled as a docker image - a set of executable workflows for managing your ontology's continuous integration, quality control, releases and dynamic imports” - source: https://incatools.github.io/ontology-development-kit/ (Accessed: 2026-02-05)
+To elaborate, docker is a tool for creating, deploying, and running containers for applications. Containers are isolated environments, designed to have everything needed to run the target application, regardless of your local operating system (OS), dependencies, and libraries. A docker container is built from a blueprint called a docker image. The individuals who designed the ODK image specified an OS, dependencies, and libraries that work for the tools commonly used to manage ontologies. This streamlines the setup required for users to begin working with an ODK‑compatible ontology while ensuring your work follows OBO community norms.
+There is lots of great guidance out there to help people get started with docker and ODK, some of which are mentioned under “Resources” below. The guidance you find here is specifically catered and simplified to support ontology curation and developer operations for GENEPIO.
+
+# Getting Started
+
+## Installing Docker
+For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - Getting set up with Docker and the Ontology Development Kit](https://oboacademy.github.io/obook/howto/odk-setup/).
+
+**Docker Desktop**
+
+1. **Go to: https://www.docker.com/products/docker-desktop/**
+2. **Download for your OS (Windows, macOS, Linux)**
+3. **Install and start Docker Desktop**
+4. **Complete setup**
+     - _Accept the “Docker Subscription Service Agreement” or you will not be able to proceed_
+     - _Use recommended or custom settings_
+     - _Create an account, login, or select the skip option_
+5. **Ensure Docker is running by opening command line and entering:**
+
+`MacOS/Linux` `Windows`
+```
+docker –version
+```
+> EXAMPLE OUTPUT: `Docker version 11.1.1, build 1a1a111`
+
+**Command-Line**
+
+[under construction - Damion has notes in foodon]
+
+## Installing and Updating ODK
+
+Pull the ODK docker image. This will take some time. You will also want to do this periodically to update your version of ODK.
+```
+docker pull obolibrary/odkfulldock
+```
+You can check and see your container docker is running by listing all running docker containers:
+```
+docker ps
+```
+Expected output - No container loaded:
+```
+CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
+```
+This is the expected output since no containers are running. To see all containers, regardless of whether they are running, use:
+```
+docker ps -a
+```
