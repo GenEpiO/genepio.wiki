@@ -89,7 +89,7 @@ sh run.sh robot --version
 
 If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
 
-## Refresh GENEPIO Imports
+## Refresh Imports
 Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)). This will only run over changed files.
 
 - **Refresh all GENEPIO imports.**:
@@ -106,7 +106,7 @@ sh run.sh refresh
 sh run.sh refresh-obi
 ```
 
-## Rebuild GENEPIO
+## Rebuild
 
 To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.
 
@@ -129,15 +129,10 @@ sh run.sh make prepare_release
 ```
 
 - **Make a new GENEPIO release, without refreshing imports**:
+
 `MacOS/Linux`
 ```
 sh run.sh make IMP=false prepare_release
-```
-
-
-`MacOS/Linux`
-```
-sh run.sh make prepare_release
 ```
 
 ## ROBOT Commands
