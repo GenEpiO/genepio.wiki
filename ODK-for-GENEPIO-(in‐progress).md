@@ -28,7 +28,7 @@ For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - G
 ```
 docker –-version
 ```
-> EXAMPLE OUTPUT: `Docker version 11.1.1, build 1a1a111`
+> EXAMPLE OUTPUT: <br /> Docker version 11.1.1, build 1a1a111
 
 **Terminal**
 
@@ -89,11 +89,26 @@ sh run.sh robot --version
 
 If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
 
+## Refresh GENEPIO Imports
+Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)). This will only run over changed files.
+
+- **Refresh all GENEPIO imports.**:
+
+`MacOS/Linux`
+```
+sh run.sh refresh
+```
+
+- **Refresh a specific GENEPIO import (e.g., OBI).**:
+
+`MacOS/Linux`
+```
+sh run.sh refresh-obi
+```
+
 ## Rebuild GENEPIO
 
-To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`. This includes refreshing any import files, based on their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)), 
-
-The following is based on running `src/ontology/run.sh`.
+To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.
 
 - **Rebuild GENEPIO**:
 
