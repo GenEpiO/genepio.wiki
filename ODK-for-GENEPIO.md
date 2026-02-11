@@ -13,7 +13,7 @@ There is lots of great guidance out there to help people get started with docker
 # Getting Started
 
 ## Installing Docker
-For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - Getting set up with Docker and the Ontology Development Kit](https://oboacademy.github.io/obook/howto/odk-setup/). The following is guidance on installing the application from a browser; for guidance on installing using terminal go to the [dockerdocs](https://docs.docker.com/desktop/).
+For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - Getting set up with Docker and the Ontology Development Kit](https://oboacademy.github.io/obook/howto/odk-setup/). The following is guidance on installing the application from a browser; for guidance on installing using terminal go to the [dockerdocs](https://docs.docker.com/desktop/). The ODK docker image requires Docker Engine version 20.10.8 or greater for v1.3.1. (source: https://github.com/INCATools/ontology-development-kit).
 
 **Docker Desktop**
 
@@ -32,11 +32,7 @@ docker –-version
 ```
 > EXAMPLE OUTPUT: <br /> Docker version 11.1.1, build 1a1a111
 
-**Terminal**
-
-[under construction - Damion has notes in foodon https://github.com/FoodOntology/foodon/wiki]
-
-## Installing and Updating ODK
+## Installing ODK
 
 1. **Pull the ODK docker image using docker in your terminal.** This will take some time. You will  want to do this periodically to update your version of ODK.
 
@@ -45,7 +41,7 @@ docker –-version
 docker pull obolibrary/odkfull
 ```
 
-2. You can **check and see your container docker is running** by listing all running docker containers:
+2. **You can check and see your container docker is running** by listing all running docker containers:
 
 `MacOS/Linux`
 ```
@@ -57,7 +53,7 @@ docker ps
 
 > NOTE: This is the expected output since no containers are running, at least for ODK purposes. The ODK container will be activated for use via the `run.sh` (aka `odk.sh`) wrapper script in the GENEPIO repository. 
 
-3. To **see all containers**, regardless of whether they are running, use:
+3. **To see all containers**, regardless of whether they are running, use:
 
 `MacOS/Linux`
 ```
@@ -66,6 +62,17 @@ docker ps -a
 > Example output: 
 > <br /> CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
 > <br /> 055a17a85efa   obolibrary/odkfull   "/usr/local/sbin/odk…"   5 minutes ago   Up 5 minutes             happy_gauss
+
+## Updating ODK
+
+1. **Pull the ODK docker image using docker in your terminal.** This will take some time. 
+
+`MacOS/Linux`
+```
+docker pull obolibrary/odkfull:latest
+```
+
+2. Check the latest release notes to see if you have pulled a "point release" or a "major release". You don't need to do anything further for a point release, but a major release will have specific instructions for how the repo should be updated. Bring a major release repository update to the attention of the GENEPIO dev team before pushing any changes.
 
 # Running ODK
 
@@ -98,14 +105,14 @@ Here we are refreshing import files, based on changes to their `[ontology]_ontof
 
 `MacOS/Linux`
 ```
-sh run.sh refresh
+sh run.sh make refresh
 ```
 
 - **Refresh a specific GENEPIO import (e.g., OBI).**:
 
 `MacOS/Linux`
 ```
-sh run.sh refresh-obi
+sh run.sh make refresh-obi
 ```
 
 ## Rebuild
