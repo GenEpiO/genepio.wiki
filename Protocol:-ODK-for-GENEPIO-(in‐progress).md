@@ -23,7 +23,7 @@ For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - G
 
 `MacOS/Linux` `Windows`
 ```
-docker –version
+docker –-version
 ```
 > EXAMPLE OUTPUT: `Docker version 11.1.1, build 1a1a111`
 
