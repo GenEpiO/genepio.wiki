@@ -50,7 +50,7 @@ docker ps
 > Example output:
 > <br /> CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
 
-This is the expected output since no containers are running, at least for ODK purposes.  
+> NOTE: This is the expected output since no containers are running, at least for ODK purposes. The ODK container will be activated for use via the `run.sh` (aka `odk.sh`) wrapper script in the GENEPIO repository. 
 
 3. To **see all containers**, regardless of whether they are running, use:
 
