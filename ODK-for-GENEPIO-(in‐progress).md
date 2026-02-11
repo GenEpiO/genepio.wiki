@@ -91,9 +91,11 @@ If you've gotten this far, congratulations! Now you can use ODK to invoke tools 
 
 ## Rebuild GENEPIO
 
-To rebuild/remake/refresh GENEPIO is to update any import files, based on their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)), and regenerate `src/ontology/genepio.owl`. The following is based on running `src/ontology/run.sh`.
+To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`. This includes refreshing any import files, based on their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)), 
 
-1. **Rebuild GENEPIO**:
+The following is based on running `src/ontology/run.sh`.
+
+- **Rebuild GENEPIO**:
 
 `MacOS/Linux`
 ```
@@ -139,7 +141,7 @@ sh run.sh robot export --input genepio.owl --header "ID|LABEL|SYNONYMS" --export
 
 # [Makefile](https://github.com/GenEpiO/genepio/blob/master/src/ontology/Makefile) Command Reference
 
-The command reference from `genepio/src/ontology/Makefile`
+The command reference from `genepio/src/ontology/Makefile` that are invoked by `sh run.sh make`. When no target is declared (e.g. `sh run.sh make` on it's own), it executes the default goal defined by the makefile.
 
 ```
 Core commands:
