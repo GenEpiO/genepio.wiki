@@ -1,3 +1,5 @@
+Author: Rhiannon Cameron (2026-02-11)
+
 _NOTES:_
 - _If you’re using a different operating system and identifier OS‑specific steps that aren’t covered here, please share those so we can help future users in the same situation._
 - _Command line inputs are preceded by the operating system they have been tested on (E.g._ `MacOS/Linux` _and/or_ `Windows` _)._
@@ -11,7 +13,7 @@ There is lots of great guidance out there to help people get started with docker
 # Getting Started
 
 ## Installing Docker
-For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - Getting set up with Docker and the Ontology Development Kit](https://oboacademy.github.io/obook/howto/odk-setup/).
+For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - Getting set up with Docker and the Ontology Development Kit](https://oboacademy.github.io/obook/howto/odk-setup/). The following is guidance on installing the application from a browser; for guidance on installing using terminal go to the [dockerdocs](https://docs.docker.com/desktop/).
 
 **Docker Desktop**
 
