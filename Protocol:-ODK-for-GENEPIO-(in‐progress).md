@@ -19,7 +19,7 @@ For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - G
      - _Accept the “Docker Subscription Service Agreement” or you will not be able to proceed_
      - _Use recommended or custom settings_
      - _Create an account, login, or select the skip option_
-5. **Ensure Docker is running by opening command line and entering:**
+5. **Ensure Docker is running by opening terminal and entering:**
 
 `MacOS/Linux` `Windows`
 ```
@@ -27,25 +27,37 @@ docker –version
 ```
 > EXAMPLE OUTPUT: `Docker version 11.1.1, build 1a1a111`
 
-**Command-Line**
+**Terminal**
 
 [under construction - Damion has notes in foodon]
 
 ## Installing and Updating ODK
 
-Pull the ODK docker image. This will take some time. You will also want to do this periodically to update your version of ODK.
+1. **Pull the ODK docker image using docker in your terminal.** This will take some time. You will  want to do this periodically to update your version of ODK.
+
+`MacOS/Linux`
 ```
 docker pull obolibrary/odkfulldock
 ```
-You can check and see your container docker is running by listing all running docker containers:
+
+2. You can **check and see your container docker is running** by listing all running docker containers:
+
+`MacOS/Linux`
 ```
 docker ps
 ```
-Expected output - No container loaded:
-```
-CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
-```
-This is the expected output since no containers are running. To see all containers, regardless of whether they are running, use:
+
+> Example output:
+> <br /> CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
+
+This is the expected output since no containers are running, at least for ODK purposes.  
+
+3. To **see all containers**, regardless of whether they are running, use:
+
+`MacOS/Linux`
 ```
 docker ps -a
 ```
+> Example output: 
+> <br /> CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
+> <br /> 055a17a85efa   obolibrary/odkfull   "/usr/local/sbin/odk…"   5 minutes ago   Up 5 minutes             happy_gauss
