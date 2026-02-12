@@ -115,15 +115,10 @@ Here we are refreshing import files, based on changes to their `[ontology]_ontof
 
 `MacOS/Linux`
 ```
-sh run.sh make refresh-imports
+sh run.sh make
 ```
 
-- **Refresh a specific GENEPIO import (e.g., OBI).**:
-
-`MacOS/Linux`
-```
-sh run.sh make refresh-obi
-```
+NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports.
 
 ## Rebuild
 
