@@ -47,23 +47,26 @@ http://purl.obolibrary.org/obo/ENVO_01000252 # aquatic - freshwater - lake
 _Note: If you want to add a new ontology to the list you will need to add more headers/information. You can follow examples executed for other existing OntoFox ontology imports or use https://ontofox.hegroup.org/ to generate the output._
 
 ## Refresh Imports (steps 2-4)
-_Source:_ https://pato-ontology.github.io/pato/odk-workflows/UpdateImports/#refresh-imports
 
 _prerequisite:_ ODK & Docker installed
 
-2. **Navigate to the ontology directory.**
+2. **Navigate to the ODK wrapper script directory.**
 ```
 cd src/ontology
 ```
 
-3. **To refresh all imports, run:**
+3. **Refresh all GENEPIO imports.**:
+
+`MacOS/Linux`
 ```
-sh run.sh make refresh
+sh run.sh make refresh-imports
 ```
 
-4. **To refresh a specific imports (e.g., chebi), run:**
+4. ALTERNATIVELY **Refresh a specific GENEPIO import (e.g., OBI).**:
+
+`MacOS/Linux`
 ```
-sh run.sh make refresh-chebi
+sh run.sh make refresh-obi
 ```
 
 # Hierarchy Realignment of Non-OBOF Compliant Ontologies
