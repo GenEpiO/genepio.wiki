@@ -1,4 +1,6 @@
-Author: Rhiannon Cameron (2026-02-11)
+**Author:** Rhiannon Cameron [[0000-0002-9578-0788](http://orcid.org/0000-0002-9578-0788)]
+
+---
 
 _NOTES:_
 - _If you’re using a different operating system and identifier OS‑specific steps that aren’t covered here, please share those so we can help future users in the same situation._
