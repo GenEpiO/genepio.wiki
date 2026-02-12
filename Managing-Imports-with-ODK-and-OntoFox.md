@@ -1,3 +1,6 @@
+**Author:** Rhiannon Cameron [[0000-0002-9578-0788](http://orcid.org/0000-0002-9578-0788)]
+
+---
 We are in a transition period where some imports are managed via the **OBO Development Kit (ODK)** and others via **OntoFox**. Until migration is complete, please follow the guidelines below.
 
 # TLDR
