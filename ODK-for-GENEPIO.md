@@ -68,14 +68,21 @@ docker ps -a
 
 ## Updating ODK
 
-1. **Pull the ODK docker image using docker in your terminal.** This will take some time. 
+1. **Check to see if your current ODK version is out of date with the [latest release](https://github.com/INCATools/ontology-development-kit/releases/latest).**
+
+`MacOS/Linux`
+```
+sh run.sh make odkversion
+```
+
+2. **Pull the ODK docker image using docker in your terminal.** This will take some time. 
 
 `MacOS/Linux`
 ```
 docker pull obolibrary/odkfull:latest
 ```
 
-2. **Check the [latest release notes](https://github.com/INCATools/ontology-development-kit/releases/tag/v1.6) to see if you have pulled a "point release" or a "major release".** You don't need to do anything further for a point release, but a major release will have specific instructions for how the repo should be updated. Bring a major release repository update to the attention of the GENEPIO dev team before pushing any changes.
+3. **Check the [latest release notes](https://github.com/INCATools/ontology-development-kit/releases/latest) to see if you have pulled a "point release" or a "major release".** You don't need to do anything further for a point release, but a major release will have specific instructions for how the repo should be updated. Bring a major release repository update to the attention of the GENEPIO dev team before pushing any changes.
 
 # Running ODK
 
