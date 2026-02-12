@@ -108,7 +108,7 @@ Here we are refreshing import files, based on changes to their `[ontology]_ontof
 
 `MacOS/Linux`
 ```
-sh run.sh make refresh
+sh run.sh make refresh-imports
 ```
 
 - **Refresh a specific GENEPIO import (e.g., OBI).**:
