@@ -68,7 +68,7 @@ NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as 
 
 **RULE: Align Imported Terms to OBO/COB Hierarchies** 
 
-For now we currently allow the import of some non-OBO Foundry compliant ontologies into GENEPIO. Whether to continue this practice is actively being discussed, but for the time being the rule is that we don't import terms in their native hierarchy and instead fit them or their lower level branches into the appropriate OBO/COB hierarchy in GENEPIO.
+For now, GENEPIO allows the import of some non‑OBO Foundry compliant ontologies. Whether we will continue this practice is under active discussion. In the meantime, the rule is that we do not accept or preserve the native hierarchy of non‑OBO Foundry conformant ontologies. Instead, we import only the terms or lower‑level branches that are deemed compatible and fit them into the appropriate COB (or BFO) hierarchy within GENEPIO.
 
 ## OntoFox
 
