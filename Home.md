@@ -1,5 +1,7 @@
 The Genomic Epidemiology Ontology (GenEpiO) project aims to develop a more comprehensive controlled vocabulary for infectious disease surveillance and outbreak investigations. Recognizing that GenEpiO encompasses many domains, we have formed a [GenEpiO consortium](http://genepio.org/consortium/) for enhancing its content via interested parties that need particular domain terminology. For more information explore this wiki or www.genepio.org.
 
+GENEPIO has transitioned from the Basic Formal Ontology (BFO) to the Core Ontology for Biology and Biomedicine (COB) upper-level structure.
+
 # Resources Overview
 
 _Edit and sometimes event comment access is limited to CIDGOH developers and curators. If you are a GENEPIO curator or collaborator in need of access please contact the GENEPIO team._
