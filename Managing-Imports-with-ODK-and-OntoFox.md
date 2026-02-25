@@ -51,6 +51,8 @@ _Note: If you want to add a new ontology to the list you will need to add more h
 _prerequisite:_ ODK & Docker installed
 
 2. **Navigate to the ODK wrapper script directory.**
+
+`MacOS/Linux`
 ```
 cd src/ontology
 ```
@@ -75,11 +77,13 @@ Note: GENEPIO has transitioned from the Basic Formal Ontology (BFO) to the Core 
 ## OntoFox
 
 1. **Open the `<ontology>_ontofox.txt` import file for the class you are realigning.** Example:
+
 ```
 genepio\src\ontology\imports\general_ontofox.txt
 ```
 
 2. **Find/add the line of code for class you are realigning.** Example:
+
 ```
 http://purl.obolibrary.org/obo/NCIT_C17828 # Biological Process
 ```
