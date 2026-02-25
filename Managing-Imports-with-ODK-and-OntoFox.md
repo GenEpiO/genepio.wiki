@@ -70,6 +70,8 @@ NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as 
 
 For now, GENEPIO allows the import of some non‑OBO Foundry compliant ontologies. Whether we will continue this practice is under active discussion. In the meantime, the rule is that we do not accept or preserve the native hierarchy of non‑OBO Foundry conformant ontologies. Instead, we import only the terms or lower‑level branches that are deemed compatible and fit them into the appropriate COB (or BFO) hierarchy within GENEPIO.
 
+Note: GENEPIO has transitioned from the Basic Formal Ontology (BFO) to the Core Ontology for Biology and Biomedicine (COB) upper-level structure. COB does contain BFO terms within it's structure, but if a BFO term unexpected appears at the upper-level this is likely an artifact resulting from importing from ontologies that have not yet transitioned to BFO.
+
 ## OntoFox
 
 1. **Open the `<ontology>_ontofox.txt` import file for the class you are realigning.** Example:
