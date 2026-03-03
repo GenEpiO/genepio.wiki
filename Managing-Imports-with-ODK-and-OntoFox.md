@@ -100,3 +100,8 @@ subClassOf http://purl.obolibrary.org/obo/BFO_0000015 # process
 
 _[Under Construction]_
 
+# Hierarchy Realignment of Non-Ontology Resources
+
+**RULE: Align Imported Terms to OBO/COB Hierarchies**
+
+_[Under Construction: We need a protocol for pulling into an import file (preferred) and adding directly to the edit via Protege]_
