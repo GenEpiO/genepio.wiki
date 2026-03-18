@@ -2,7 +2,7 @@
 
 The latest COB structure can be viewed [here](https://www.ebi.ac.uk/ols4/ontologies/cob).
 
-# Hierarchy Realignment of OBOF Ontologies
+# OBOF Ontologies
 
 **RULE: Align Imported Terms to COB/BFO Hierarchies** 
 
@@ -34,7 +34,7 @@ subClassOf http://purl.obolibrary.org/obo/COB_0000502 # Characteristic
 
 _[Under Construction]_
 
-# Hierarchy Realignment of Non-OBOF Compliant Ontologies
+# Non-OBOF Compliant Ontologies
 
 _To determine whether you should proceed with the term you have found, follow the [internal evaluation protocol](https://docs.google.com/document/d/1UJbkBEbd39Ut28xjd5SJDiGIbejXSdxKh5FrpNuuRt4/edit?usp=sharing)._
 
@@ -70,7 +70,7 @@ subClassOf http://purl.obolibrary.org/obo/BFO_0000015 # process
 
 _[Under Construction]_
 
-# Hierarchy Realignment of Non-Ontology Resources
+# Non-Ontology Resources
 
 _To determine whether you should proceed with the term you have found, follow the [internal evaluation protocol](https://docs.google.com/document/d/1UJbkBEbd39Ut28xjd5SJDiGIbejXSdxKh5FrpNuuRt4/edit?usp=sharing)._
 
