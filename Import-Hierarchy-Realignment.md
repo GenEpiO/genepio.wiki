@@ -1,10 +1,48 @@
+**GENEPIO has transitioned from the Basic Formal Ontology (BFO) to the Core Ontology for Biology and Biomedicine (COB) upper-level structure and consequently all GENEPIO and imported terms should align to COB.** If a non-COB BFO term unexpected appears at the upper-level this is likely an artifact resulting from importing from ontologies that have not yet transitioned to BFO. These cases can be resolved by following the "Hierarchy Realignment of Non-OBOF Compliant Ontologies" process below. In rare cases when a BFO term does not fit the current COB hierarchy (e.g. BFO:0000011), bring your case the Oc/Or curation meeting and/or slack channel.
+
+The latest COB structure can be viewed [here](https://www.ebi.ac.uk/ols4/ontologies/cob).
+
+# Hierarchy Realignment of OBOF Ontologies
+
+**RULE: Align Imported Terms to COB/BFO Hierarchies** 
+
+**Example:** Upper-level BFO OBOF Ontologies, ontologies with non-OBOF intermediates that aren't needed, etc.
+
+## OntoFox
+
+1. **Open the `<ontology>_ontofox.txt` import file for the class you are realigning.** Example:
+
+```
+genepio\src\ontology\imports\general_ontofox.txt
+```
+
+2. **Find/add the line of code for class you are realigning.** Example:
+
+```
+http://purl.obolibrary.org/obo/GSSO_009479 # Culturally-specific gender identity
+```
+
+3. **Declare `subClassOf http://purl.obolibrary.org/obo/<CURIE>` in the line underneath the class.** Example:
+```
+http://purl.obolibrary.org/obo/GSSO_009479 # Culturally-specific gender identity
+subClassOf http://purl.obolibrary.org/obo/COB_0000502 # Characteristic
+```
+
+4. **Refresh imports.** Click ([here](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox#refresh-imports-steps-2-3)) for details.
+
+## ODK
+
+_[Under Construction]_
+
 # Hierarchy Realignment of Non-OBOF Compliant Ontologies
 
-**RULE: Align Imported Terms to OBO/COB Hierarchies** 
+_To determine whether you should proceed with the term you have found, follow the [internal evaluation protocol](https://docs.google.com/document/d/1UJbkBEbd39Ut28xjd5SJDiGIbejXSdxKh5FrpNuuRt4/edit?usp=sharing)._
 
-For now, GENEPIO allows the import of some non‑OBO Foundry compliant ontologies. Whether we will continue this practice is under active discussion. In the meantime, the rule is that we do not accept or preserve the native hierarchy of non‑OBO Foundry conformant ontologies. Instead, we import only the terms or lower‑level branches that are deemed compatible and fit them into the appropriate COB (or BFO) hierarchy within GENEPIO.
+**RULE: Align Imported Terms to COB/BFO Hierarchies** 
 
-Note: GENEPIO has transitioned from the Basic Formal Ontology (BFO) to the Core Ontology for Biology and Biomedicine (COB) upper-level structure. COB does contain BFO terms within it's structure, but if a BFO term unexpected appears at the upper-level this is likely an artifact resulting from importing from ontologies that have not yet transitioned to BFO.
+**Example:** NCI Thesaurus OBO Edition (NCIT)
+
+For now, GENEPIO allows the import of some non‑OBO Foundry compliant ontologies on a case-by-case basis. Whether we will continue this practice is under active discussion. In the meantime, the rule is that we do not accept or preserve the native hierarchy of non‑OBO Foundry conformant ontologies. Instead, we import only the terms or lower‑level branches that are deemed compatible and fit them into the appropriate COB (or BFO) hierarchy within GENEPIO.
 
 ## OntoFox
 
@@ -26,7 +64,7 @@ http://purl.obolibrary.org/obo/NCIT_C17828 # Biological Process
 subClassOf http://purl.obolibrary.org/obo/BFO_0000015 # process
 ```
 
-4. **Refresh imports.**
+4. **Refresh imports.** Click ([here](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox#refresh-imports-steps-2-3)) for details.
 
 ## ODK
 
@@ -34,6 +72,10 @@ _[Under Construction]_
 
 # Hierarchy Realignment of Non-Ontology Resources
 
-**RULE: Align Imported Terms to OBO/COB Hierarchies**
+_To determine whether you should proceed with the term you have found, follow the [internal evaluation protocol](https://docs.google.com/document/d/1UJbkBEbd39Ut28xjd5SJDiGIbejXSdxKh5FrpNuuRt4/edit?usp=sharing)._
+
+**RULE: Align Imported Terms to COB/BFO Hierarchies**
+
+**Example:** Wikidata 
 
 _[Under Construction: We need a protocol for pulling into an import file (preferred) and adding directly to the edit via Protege]_
