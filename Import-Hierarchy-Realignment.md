@@ -1,3 +1,7 @@
+**Author:** Rhiannon Cameron [[0000-0002-9578-0788](http://orcid.org/0000-0002-9578-0788)]
+
+---
+
 **GENEPIO has transitioned from the Basic Formal Ontology (BFO) to the Core Ontology for Biology and Biomedicine (COB) upper-level structure and consequently all GENEPIO and imported terms should align to COB.** If a non-COB BFO term unexpected appears at the upper-level this is likely an artifact resulting from importing from ontologies that have not yet transitioned to BFO. These cases can be resolved by following the "Hierarchy Realignment of Non-OBOF Compliant Ontologies" process below. In rare cases when a BFO term does not fit the current COB hierarchy (e.g. BFO:0000011), bring your case the Oc/Or curation meeting and/or slack channel.
 
 The latest COB structure can be viewed [here](https://www.ebi.ac.uk/ols4/ontologies/cob).
