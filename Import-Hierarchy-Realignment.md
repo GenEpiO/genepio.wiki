@@ -78,4 +78,4 @@ _To determine whether you should proceed with the term you have found, follow th
 
 **Example:** Wikidata 
 
-_[Under Construction: We need a protocol for pulling into an import file (preferred) and adding directly to the edit via Protege]_
+_[Under Construction: We need a protocol for pulling into a ROBOT import file (preferred) and adding directly to the edit via Protege. Example of a manually curated Wikidata ROBOT can be seen in the internal "2025 FOODON SSSOM Mappings" table; ask team for access.]_
