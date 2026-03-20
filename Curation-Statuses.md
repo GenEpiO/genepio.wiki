@@ -1,9 +1,10 @@
 **Author:** Rhiannon Cameron [[0000-0002-9578-0788](http://orcid.org/0000-0002-9578-0788)]
 
 ---
-Curation statuses used to monitor the development of ontology terms within GENEPIO; note that the "guidance" column is specific to GENEPIO and may not be transferable to the ontologies. Curation statuses use instances of the 
+**An overview of the curation statuses used to monitor the development of ontology terms within GENEPIO. Note that the "guidance" column is specific to GENEPIO and may not be transferable to the ontologies.**
 
-**Curation Status Specification** [[IAO:0000078](http://purl.obolibrary.org/obo/IAO_0000078)]: The curation status of the term. The allowed values come from an enumerated list of predefined terms. See the specification of these instances for more detailed definitions of each enumerated value.
+Curation statuses use instances of:
+> **Curation Status Specification** [[IAO:0000078](http://purl.obolibrary.org/obo/IAO_0000078)]: The curation status of the term. The allowed values come from an enumerated list of predefined terms. See the specification of these instances for more detailed definitions of each enumerated value.
 
 | Curation Status Specification | CURIE | Definition | Comment |
 | --- | --- | --- | --- |
