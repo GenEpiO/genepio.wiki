@@ -47,7 +47,7 @@ imports/
 
 <Put detailed protocol and guidance here>
 
-`MacOS`
+`MacOS/Linux`
 
 ```
 sh run.sh robot template --template imports/robot/test.tsv --input "genepio-full.owl" --ontology-iri "http://purl.obolibrary.org/obo/genepio/imports/test.owl" --output imports/test.owl
