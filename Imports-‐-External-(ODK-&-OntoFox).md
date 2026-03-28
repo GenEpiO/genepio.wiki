@@ -6,7 +6,7 @@
 
 External imports bring in terms from non‑GENEPIO ontologies. We are currently transitioning from a mixed import system, where some imports are managed via the **OBO Development Kit (ODK)** and others via **OntoFox**, to a consolidated ODK-managed workflow. During transition, imports are managed either by ODK or OntoFox, but refreshed through the ODK build process. Until migration is complete, please follow the guidelines below.
 
-# Import Management Modes
+## Import Management Modes
 
 **ODK‑Managed External Imports**
 
@@ -26,7 +26,7 @@ For imports not yet set up under ODK (e.g., general imports), we continue to use
 
 Run the make target; the `--create-dirs` output shows which directory trees ODK is creating/refreshing (ODK-managed) vs. which are left untouched (likely OntoFox-managed).
 
-# External vs Internal Imports
+## External vs Internal Imports
 
 **The current protocol is for external import management.** See the navigation pane on the right hand side of the wiki for the internal ROBOT-based imports protocol.
 
@@ -34,7 +34,7 @@ Run the make target; the `--create-dirs` output shows which directory trees ODK 
 
 **Internal imports** originate from within the GENEPIO ecosystem. Depending on the nature and stability of the terms involved, these imports may either remain as static imports or be merged directly into the primary GENEPIO OWL files. The decision is based on what is most appropriate for long‑term maintenance, governance, and reuse of the terms in question.
 
-# Relevant Repository Structure Paths
+## Relevant Files
 
 ```
 src/ontology/
