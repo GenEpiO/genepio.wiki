@@ -86,14 +86,16 @@ http://purl.obolibrary.org/obo/ENVO_01000252 # aquatic - freshwater - lake
 
 _prerequisite:_ ODK & Docker installed
 
-2. **Navigate to the ODK wrapper script directory.**
+2. **Run ODK image via Docker Desktop.**
+
+3. **Navigate to the ODK wrapper script directory.**
 
 `MacOS/Linux`
 ```
 cd src/ontology
 ```
 
-3. **Refresh all GENEPIO imports.**:
+4. **Refresh all GENEPIO imports.**:
 
 `MacOS/Linux`
 ```
@@ -105,12 +107,14 @@ sh run.sh make
 
 **ODK‑Managed Import**
 
-1. Edit `*_terms.txt`
-2. Navigate to ODK wrapper script directory.
-3. Run `sh run.sh make`
+1. Edit `src/ontology/imports/*_terms.txt`.
+2. Run ODK image via Docker Desktop.
+3. Navigate to ODK wrapper script directory `src/ontology`.
+4. Refresh imports by running `sh run.sh make`.
 
 **OntoFox‑Managed Import**
 
-1. Edit `*_ontofox.txt`
-2. Navigate to ODK wrapper script directory.
-3. Run `sh run.sh make`
+1. Edit `src/ontology/imports/*_ontofox.txt`.
+2. Run ODK image via Docker Desktop.
+3. Navigate to ODK wrapper script directory `src/ontology`.
+4. Refresh imports by running `sh run.sh make`.
