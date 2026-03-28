@@ -33,7 +33,7 @@ External imports are imports drawn from ontologies that are not GENEPIO. These a
 
 Choose one of the following based on how the ontology is imported: A1 or A2.
 
-#### (A1) ODK-Managed Imports
+**(A1) ODK-Managed Imports**
 
 1. **Add or remove terms from the relevant seed list** (e.g., `src/ontology/imports/chebi_terms.txt`, etc.).  Example: Add "CHEBI:15379 and CHEBI:16301". Optionally, include a # comment that gives label information.
 ```
@@ -41,7 +41,7 @@ CHEBI:15379 # dioxygen
 CHEBI:16301 # nitrite
 ```
 
-#### (A2) OntoFox-Managed Imports
+**(A2) OntoFox-Managed Imports**
 
 1. **Add or remove terms from the relevant seed list** (e.g., `src/ontology/imports/general_ontofox.txt`, etc.). Example: Add "ENVO:00002030, ENVO:00000873, and ENVO:01000252". Optionally, include a # comment that gives label information.
 ```
