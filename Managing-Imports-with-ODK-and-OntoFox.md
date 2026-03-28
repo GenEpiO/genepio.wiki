@@ -25,7 +25,7 @@ Run the make target; the `--create-dirs` output shows which directory trees ODK 
 
 # Update Imports
 
-## ODK-Managed Imports (step 1)
+## (1) ODK-Managed Imports
 
 1. **Add or remove terms from the relevant seed list** (e.g., `src/ontology/imports/chebi_terms.txt`, etc.).  Example: Add "CHEBI:15379 and CHEBI:16301". Optionally, include a # comment that gives label information.
 ```
@@ -33,7 +33,7 @@ CHEBI:15379 # dioxygen
 CHEBI:16301 # nitrite
 ```
 
-## OntoFox-Managed Imports (step 1)
+## (1) OntoFox-Managed Imports
 
 1. **Add or remove terms from the relevant seed list** (e.g., `src/ontology/imports/general_ontofox.txt`, etc.). Example: Add "ENVO:00002030, ENVO:00000873, and ENVO:01000252". Optionally, include a # comment that gives label information.
 ```
@@ -47,7 +47,7 @@ http://purl.obolibrary.org/obo/ENVO_01000252 # aquatic - freshwater - lake
 ```
 _Note: If you want to add a new ontology to the list you will need to add more headers/information. You can follow examples executed for other existing OntoFox ontology imports or use https://ontofox.hegroup.org/ to generate the output._
 
-## Refresh Imports (steps 2-3)
+## (2-3) Refresh Imports
 
 _prerequisite:_ ODK & Docker installed
 
