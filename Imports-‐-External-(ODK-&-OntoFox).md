@@ -42,9 +42,9 @@ src/
 │   ├── imports/
 │   │   ├── *_terms.txt       # ODK-managed configs - EDITABLE
 │   │   ├── *_ontofox.txt     # OntoFox-managed configs - EDITABLE
-│   │   ├── *-imports.owl     # ROBOT Generated import OWL files for reference by edit.owl - DO NOT EDIT
+│   │   ├── *-import.owl     # ROBOT Generated import OWL files for reference by edit.owl - DO NOT EDIT
 imports/                  
-├── *-imports.owl     # ODK Generated import OWL files for full.owl - DO NOT EDIT
+├── *-import.owl     # ODK Generated import OWL files for full.owl - DO NOT EDIT
 ```
 
 # Protocol: Update Imports
