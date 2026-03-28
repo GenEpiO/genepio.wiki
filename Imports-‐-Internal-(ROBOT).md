@@ -30,17 +30,15 @@ Legend:
 
 ```
 src/
-├── ontology/
-│   ├── run.sh                    # ODK docker wrapper (DO NOT EDIT)
-│   │
-│   ├── imports/
-│   │   ├── *_import.owl          # ROBOT-generated internal import OWLs (DO NOT EDIT)
-│   │   │
-│   │   ├── robot/
-│   │   │   ├── *_import.tsv      # ROBOT input tables (EDITABLE)
+└── ontology/                     # Protocol workspace
+    ├── run.sh                    # ODK docker wrapper (DO NOT EDIT)
+    └── imports/
+        ├── *_import.owl          # ROBOT-generated internal import OWLs (DO NOT EDIT)
+        └── robot/
+            └── *_import.tsv      # ROBOT input tables (EDITABLE)
 
 imports/                  
-├── *_import.owl                  # ODK-generated release import OWLs (DO NOT EDIT)
+└── *_import.owl                  # ODK-generated release import OWLs (DO NOT EDIT)
 ```
 
 # Protocol: Update Static Tables
