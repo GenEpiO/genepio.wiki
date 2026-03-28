@@ -33,16 +33,22 @@ Run the make target; the `--create-dirs` output shows which directory trees ODK 
 **Internal imports** originate from within the GENEPIO ecosystem. Depending on the nature and stability of the terms involved, these imports may either remain as static imports or be merged directly into the primary GENEPIO OWL files. The decision is based on what is most appropriate for long‑term maintenance, governance, and reuse of the terms in question.
 
 ## Relevant Files
-
+```
+Legend:
+- EDITABLE: Source files intended for manual curation
+- DO NOT EDIT: Scripts or generated artifacts
+```
 ```
 src/
-├── ontology/
-│   ├── imports/
-│   │   ├── *_terms.txt       # ODK-managed configs - EDITABLE
-│   │   ├── *_ontofox.txt     # OntoFox-managed configs - EDITABLE
-│   │   ├── *_import.owl     # ROBOT Generated import OWL files for reference by edit.owl - DO NOT EDIT
-imports/                  
-├── *_import.owl     # ODK Generated import OWL files for full.owl - DO NOT EDIT
+└── ontology/                 # Protocol workspace
+    ├── run.sh                # ODK docker wrapper (DO NOT EDIT)
+    └── imports/
+        ├── *_terms.txt       # ODK-managed configs (EDITABLE)
+        ├── *_ontofox.txt     # OntoFox-managed configs (EDITABLE)
+        └── *_import.owl      # Generated external import OWLs for edit.owl (DO NOT EDIT)
+
+imports/             
+└── *_import.owl              # ODK-generated release import OWLs (DO NOT EDIT)
 ```
 
 # Protocol: Update Imports
