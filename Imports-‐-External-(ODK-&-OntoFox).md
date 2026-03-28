@@ -46,7 +46,7 @@ imports/
 │   ├── *-imports.owl     # ODK Generated import OWL files for full.owl - DO NOT EDIT
 ```
 
-# Update Imports
+# Protocol: Update Imports
 
 ## Quick Reference
 
@@ -62,22 +62,22 @@ imports/
 > 2. Navigate to ODK wrapper script directory.
 > 3. Run `sh run.sh make`
 
-## Step 1 - Update Import Seed Files
+## Step 1 - Update Import Configs
 
-**Choose the "Step 1" appropriate for config file used to manage the external ontology you are updating the imports for.**
+_Choose the "Step 1" appropriate for config file used to manage the external ontology you are updating the imports for._
 
-### **ODK-Managed Imports**
+**ODK-Managed Imports**
 
-1. **Add or remove terms from the relevant seed list** (e.g., `src/ontology/imports/chebi_terms.txt`, etc.).
+1. **Add or remove terms from the relevant config** (e.g., `src/ontology/imports/chebi_terms.txt`).
 > Example: Add "CHEBI:15379 and CHEBI:16301". Optionally, include a # comment that gives label information.
 ```
 CHEBI:15379 # dioxygen
 CHEBI:16301 # nitrite
 ```
 
-### **OntoFox-Managed Imports**
+**OntoFox-Managed Imports**
 
-1. **Add or remove terms from the relevant seed list** (e.g., `src/ontology/imports/general_ontofox.txt`, etc.).
+1. **Add or remove terms from the relevant config** (e.g., `src/ontology/imports/general_ontofox.txt`).
 > Example: Add "ENVO:00002030, ENVO:00000873, and ENVO:01000252". Optionally, include a # comment that gives label information.
 ```
 [Source ontology]
