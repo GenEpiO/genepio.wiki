@@ -109,7 +109,7 @@ sh run.sh robot --version
 If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
 
 ## Refresh Imports
-Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see: [Managing Imports with ODK and OntoFox](https://github.com/GenEpiO/genepio/wiki/Managing-Imports-with-ODK-and-OntoFox)). This will only run over changed files.
+Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see the wikipage: [Imports ‐ External (ODK & OntoFox)](https://github.com/GenEpiO/genepio/wiki/Imports-%E2%80%90-External-(ODK-&-OntoFox)). This will only run over changed files.
 
 - **Refresh all GENEPIO imports.**:
 
