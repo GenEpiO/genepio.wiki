@@ -23,15 +23,24 @@ Internal imports bring in GENEPIO terms. These terms are maintained using **ROBO
 ## Relevant Files
 
 ```
+Legend:
+- EDITABLE: Source files intended for manual curation
+- DO NOT EDIT: Scripts or generated artifacts
+```
+
+```
 src/
 ├── ontology/
+│   ├── run.sh                    # ODK docker wrapper (DO NOT EDIT)
+│   │
 │   ├── imports/
+│   │   ├── *_import.owl          # ROBOT-generated internal import OWLs (DO NOT EDIT)
+│   │   │
 │   │   ├── robot/
-│   │   │   ├── *_import.tsv      # ROBOT input tsv template - EDITABLE
-│   │   ├── *_import.owl          # ROBOT Generated import OWL files for reference by edit.owl - DO NOT EDIT
+│   │   │   ├── *_import.tsv      # ROBOT input tables (EDITABLE)
 
 imports/                  
-├── *_import.owl                  # ODK Generated import OWL files for full.owl - DO NOT EDIT
+├── *_import.owl                  # ODK-generated release import OWLs (DO NOT EDIT)
 ```
 
 # Protocol: Update Static Tables
@@ -39,6 +48,12 @@ imports/
 [UNDER CONSTRUCTION]
 
 <Put detailed protocol and guidance here>
+
+`MacOS`
+
+```
+sh run.sh robot template --template imports/robot/test.tsv --input "genepio-full.owl" --ontology-iri "http://purl.obolibrary.org/obo/genepio/imports/test.owl" --output imports/test.owl
+```
 
 ## Quick Reference
 
