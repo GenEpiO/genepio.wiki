@@ -47,20 +47,6 @@ imports/
 
 # Protocol: Update Imports
 
-## Quick Reference
-
-**ODK‑Managed Import**
-
-> 1. Edit *_terms.txt
-> 2. Navigate to ODK wrapper script directory.
-> 3. Run `sh run.sh make`
-
-**OntoFox‑Managed Import**
-
-> 1. Edit *_ontofox.txt
-> 2. Navigate to ODK wrapper script directory.
-> 3. Run `sh run.sh make`
-
 ## Step 1 - Update Import Configs
 
 _Choose the "Step 1" appropriate for config file used to manage the external ontology you are updating the imports for._
@@ -77,6 +63,8 @@ CHEBI:16301 # nitrite
 **OntoFox-Managed Imports**
 
 1. **Add or remove terms from the relevant config** (e.g., `src/ontology/imports/general_ontofox.txt`).
+> _Note: If you want to add a new ontology to the list you will need to add more headers/information. You can follow examples executed for other existing OntoFox ontology imports or use https://ontofox.hegroup.org/ to generate the output._
+
 > Example: Add "ENVO:00002030, ENVO:00000873, and ENVO:01000252". Optionally, include a # comment that gives label information.
 ```
 [Source ontology]
@@ -87,7 +75,6 @@ http://purl.obolibrary.org/obo/ENVO_00002030 # aquatic
 http://purl.obolibrary.org/obo/ENVO_00000873 # aquatic - freshwater
 http://purl.obolibrary.org/obo/ENVO_01000252 # aquatic - freshwater - lake
 ```
-_Note: If you want to add a new ontology to the list you will need to add more headers/information. You can follow examples executed for other existing OntoFox ontology imports or use https://ontofox.hegroup.org/ to generate the output._
 
 ## Step 2 - Refresh Imports
 
@@ -106,5 +93,18 @@ cd src/ontology
 ```
 sh run.sh make
 ```
+> _NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports._
 
-_NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports._
+## Quick Reference
+
+**ODK‑Managed Import**
+
+1. Edit `*_terms.txt`
+2. Navigate to ODK wrapper script directory.
+3. Run `sh run.sh make`
+
+**OntoFox‑Managed Import**
+
+1. Edit `*_ontofox.txt`
+2. Navigate to ODK wrapper script directory.
+3. Run `sh run.sh make`
