@@ -31,9 +31,9 @@ Run the make target; the `--create-dirs` output shows which directory trees ODK 
 
 **Internal imports** originate from within the GENEPIO ecosystem. Depending on the nature and stability of the terms involved, these imports may either remain as static imports or be merged directly into the primary GENEPIO OWL files. The decision is based on what is most appropriate for long‑term maintenance, governance, and reuse of the terms in question.
 
-## Update Imports
+# Update Imports
 
-### (Part A) Update Import Seed Files
+## (Part A) Update Import Seed Files
 
 Choose one of the following based on how the ontology is imported: A1 or A2.
 
@@ -59,7 +59,7 @@ http://purl.obolibrary.org/obo/ENVO_01000252 # aquatic - freshwater - lake
 ```
 _Note: If you want to add a new ontology to the list you will need to add more headers/information. You can follow examples executed for other existing OntoFox ontology imports or use https://ontofox.hegroup.org/ to generate the output._
 
-### (Part B) Refresh Imports
+## (Part B) Refresh Imports
 
 _prerequisite:_ ODK & Docker installed
 
@@ -78,15 +78,4 @@ sh run.sh make
 ```
 
 _NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports._
-
-# Internal Imports
-
-
-
-## Update Imports
-
-
-
-
-
 
