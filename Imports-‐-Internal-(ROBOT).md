@@ -36,12 +36,22 @@ imports/
 
 # Protocol: Update Static Tables
 
+[UNDER CONSTRUCTION]
+
+<Put detailed protocol and guidance here>
+
 ## Quick Reference
 
-## Detailed Guidance
+[UNDER CONSTRUCTION]
+<Super concise version see example under external imports>
+
 
 # Protocol: Merging Temporary Tables
 
+[UNDER CONSTRUCTION]
+<Put detailed protocol and guidance here>
+
 ## Quick Reference
 
-## Detailed Guidance
+[UNDER CONSTRUCTION]
+<Super concise version see example under external imports>
