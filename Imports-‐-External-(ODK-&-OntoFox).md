@@ -119,11 +119,11 @@ sh run.sh make
 3. Navigate to ODK wrapper script directory `src/ontology`.
 4. Refresh imports by running `sh run.sh make`.
 
-# Troubleshooting
-
-## Adding an External Ontology
+# Protocol: Add New Imports
 
 [to be written]
+
+# Troubleshooting
 
 ## Switching from ODK to OntoFox
 
