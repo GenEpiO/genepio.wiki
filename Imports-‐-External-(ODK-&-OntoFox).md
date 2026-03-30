@@ -121,7 +121,7 @@ sh run.sh make
 
 # Troubleshooting
 
-## Adding a new import ontology
+## Adding a New Import Ontology
 
 [to be written]
 
