@@ -121,6 +121,10 @@ sh run.sh make
 
 # Troubleshooting
 
+## Adding a new import ontology
+
+[to be written]
+
 ## Switching from ODK to OntoFox
 
 1. **Update `src/ontology/genepio-odk.yaml` so that the ODK managed ontology is switched to use a custom import module.**
