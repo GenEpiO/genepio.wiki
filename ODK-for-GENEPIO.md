@@ -167,11 +167,13 @@ sh run.sh robot export --input genepio.owl --header "ID|LABEL|SYNONYMS" --export
 
 The command reference from `genepio/src/ontology/Makefile` that are invoked by `sh run.sh make`. When no target is declared (e.g. `sh run.sh make` on it's own), it executes the default goal defined by the makefile.
 
+**ODK 1.6.1**
+
 ```
 Core commands:
 * prepare_release:	Run the entire release pipeline. Use make IMP=false prepare_release to avoid rerunning the imports
 * prepare_release_fast:	Run the entire release pipeline without refreshing imports, recreating components or recompiling patterns.
-* update_repo:		Update the ODK repository setup using the config file genepio-odk.yaml
+* update_repo:		Update the ODK repository setup using the config file genepio-odk.yaml (DEPRECATED)
 * test:			Running all validation tests
 * test_fast:		Runs the test suite, but without updating imports or components
 * odkversion:		Show the current version of the ODK Makefile and ROBOT.
@@ -212,6 +214,16 @@ Additional QC commands (advanced users)
 
 Examples: 
 * sh run.sh make IMP=false prepare_release
-* sh run.sh make update_repo
 * sh run.sh make test
+
+Tricks:
+* To forcefully rebuild a target even if nothing has changed, either
+  invoke the 'clean' target (which will wipe out intermediate files)
+  or touch a file that your target depends on (typically the -edit file).
+* Use the IMAGE parameter to the run.sh script to use a different image like odklite
+* Use ODK_DEBUG=yes sh run.sh make ... to print information about timing and debugging
+
+Updating the repository:
+(to apply changes to the ODK configuration or switch to a newer ODK version)
+* sh run.sh update_repo
 ```
