@@ -13,7 +13,7 @@ External imports bring in terms from non‑GENEPIO ontologies. We are currently 
 Imports handled by ODK (ODK imports.yml or equivalent ODK config `genepio-odk.yaml`), for which we rely on the ODK workflow (ROBOT‑based) to: fetch upstream ontology release artifacts, extract/import only the terms we use (seed signatures), materialize the /imports/<SOURCE>-imports.owl files, and keep provenance metadata consistent.
 
 **Currently managed by ODK:**
-* OBI
+* ~~OBI~~
 * ...any other imports explicitly listed in our ODK configuration
 
 You should not run OntoFox or edit OntoFox files for these sources. Some of ODK managed imports have OntoFox file artifacts that will remain until we are confident they are not longer needed as backup. 
@@ -118,3 +118,43 @@ sh run.sh make
 2. Run ODK image via Docker Desktop.
 3. Navigate to ODK wrapper script directory `src/ontology`.
 4. Refresh imports by running `sh run.sh make`.
+
+# Troubleshooting
+
+## Switching from ODK to OntoFox
+
+1. **Update `src/ontology/genepio-odk.yaml` so that the ODK managed ontology is switched to use a custom import module.**
+
+EXAMPLE - Before:
+```
+    - id: obi
+      module_type: filter
+```
+EXAMPLE - After:
+```
+    - id: obi
+      use_custom_import_module: TRUE
+```
+
+2. **Update `src/ontology/genepio.Makefile` to create the custom import module reference by `genepio-odk.yaml`.** You can copy-paste an existing import module and update the labels to match the intended ontology.
+
+EXAMPLE:
+```
+# OBI
+mirror/obi_import.owl:
+	echo "No mirror for $@"
+
+# Only fetches .owl if it doesn't exist or if .txt has later timestamp.
+imports/obi_import.owl: imports/obi_ontofox.txt
+	if [ $(IMP) = true ]; then curl -s -F file=@imports/obi_ontofox.txt -o $@ https://ontofox.hegroup.org/service.php; \
+	$(ROBOT) reduce -i "$@" -r ELK --xml-entities -o "$@"; fi
+
+.PRECIOUS: imports/obi_import.owl
+```
+
+3. **Refresh all GENEPIO imports.** This will generate an ontofox config file from the odk config file as well as update the target ontology import.owl:
+
+`MacOS/Linux`
+```
+sh run.sh make
+```
