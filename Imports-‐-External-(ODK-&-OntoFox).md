@@ -121,7 +121,7 @@ sh run.sh make
 
 # Troubleshooting
 
-## Adding a Source Ontology
+## Adding an External Ontology
 
 [to be written]
 
