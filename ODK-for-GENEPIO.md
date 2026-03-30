@@ -131,6 +131,17 @@ To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including
 sh run.sh make
 ```
 
+## Rebuild
+
+To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.
+
+- **Update GENEPIO Repository**:
+
+`MacOS/Linux`
+```
+sh run.sh update_repo
+```
+
 ## Prepare Release
 
 To run the entire automated ODK release pipeline. This assembles, builds, and reasons over ontology components before copying the release files to the top-level directory.
