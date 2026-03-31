@@ -10,7 +10,7 @@ External imports bring in terms from non‑GENEPIO ontologies. We are currently 
 
 **ODK‑Managed External Imports**
 
-Imports handled by ODK (ODK imports.yml or equivalent ODK config `genepio-odk.yaml`), for which we rely on the ODK workflow (ROBOT‑based) to: fetch upstream ontology release artifacts, extract/import only the terms we use (seed signatures), materialize the /imports/<SOURCE>-imports.owl files, and keep provenance metadata consistent.
+Imports handled by ODK (ODK imports.yml or equivalent ODK config `genepio-odk.yaml`), for which we rely on the ODK workflow (ROBOT‑based) to: fetch upstream ontology release artifacts, extract/import only the terms we use (seed signatures), materialize the /imports/<SOURCE>-imports.owl files, and keep provenance metadata consistent. **ODK ROBOT-based import management does NOT include intermediate values; if you want to import a branch you will have to include each class on their own lines within the config file.**
 
 **Currently managed by ODK:**
 * ~~OBI~~
