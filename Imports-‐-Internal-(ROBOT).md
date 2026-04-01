@@ -41,7 +41,7 @@ imports/
 └── *_import.owl                  # ODK-generated release import OWLs (DO NOT EDIT)
 ```
 
-# Protocol: Update Static Tables
+# Protocol: Update Tables
 
 [UNDER CONSTRUCTION]
 
@@ -68,3 +68,23 @@ sh run.sh robot template --template imports/robot/test.tsv --input "genepio-full
 
 [UNDER CONSTRUCTION]
 <Super concise version see example under external imports>
+
+# Protocol: Removing Static Tables from Direct Imports
+
+**UNDER CONSTRUCTION**
+
+need to remove artifacts from catalogue file.
+
+# Static Tables ROBOT Commands
+
+ROBOT commands quick reference for copy-paste repeatedly reference static tables.
+
+Deprecation Import
+```
+sh run.sh robot template --template imports/robot/deprecation_import.tsv --input "genepio-full.owl" --ontology-iri "http://purl.obolibrary.org/obo/genepio/imports/deprecation_import.owl" --output imports/deprecation_import.owl
+```
+
+spec_term (mint)
+```
+sh run.sh robot template --template imports/robot/specification_mint_import.tsv --input "genepio-full.owl" --ontology-iri "http://purl.obolibrary.org/obo/genepio/imports/specification_mint_import.owl" --output imports/specification_mint_import.owl
+```
