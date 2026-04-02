@@ -2,11 +2,16 @@
 
 ---
 
-NOTE: _`Linux` users may have to append `sudo` in front of terminal command depending on the distro they use (e.g., Ubuntu would require `sudo`)._
+NOTE: _`Linux` users may have to append `sudo` in front of terminal command depending on the distro they use (e.g., Ubuntu would require `sudo`).
 
 # GENEPIO Stable ODK Version
-**GENEPIO is only guaranteed to be stable with the ODK version specified below.** Always ensure the Docker container is using this stable ODK image _before_ executing the Makefile. Failure to do so will cause ODK to default to the latest release, which _is not guaranteed to be compatible with GENEPIO._
+> [!CAUTION]
+> **GENEPIO is only guaranteed to be stable with the ODK version specified below.** 
 * [**ODK 1.5.4**](https://github.com/INCATools/ontology-development-kit/releases/tag/v1.5.4)
+
+
+
+Always ensure the Docker container is using this stable ODK image _before_ executing the Makefile. Failure to do so will cause ODK to default to the latest release, which _is not guaranteed to be compatible with GENEPIO._
 
 # Introduction
 “The [Ontology Development Kit (ODK)] is - a toolbox of various ontology related tools such as ROBOT, owltools, dosdp-tools and many more, bundled as a docker image - a set of executable workflows for managing your ontology's continuous integration, quality control, releases and dynamic imports” - https://incatools.github.io/ontology-development-kit/ (Accessed: 2026-02-05)
@@ -35,7 +40,14 @@ For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - G
 docker –-version
 ```
 
+***
 ## Installing ODK
+
+**Quick Reference**
+1. Pull the ODK docker image.
+2. Check to see docker container is running (optional).
+
+**Step-by-Step**
 
 1. **Pull the ODK docker image using docker in your terminal.** This will take some time. You will  want to do this periodically to update your version of ODK. Make sure pull the [GENEPIO stable ODK version](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version) declared at the top of this wiki page.
 
@@ -69,7 +81,23 @@ CONTAINER ID   IMAGE                COMMAND                  CREATED         STA
 055a17a85efa   obolibrary/odkfull   "/usr/local/sbin/odk…"   5 minutes ago   Up 5 minutes             happy_gauss
 ```
 
+
+***
 ## Updating ODK
+
+> [!CAUTION]
+> This should only be done by experienced GENEPIO developers.
+
+**Quick-Reference**
+
+1. Check to see if your current ODK version is out of date with the [latest release](https://github.com/INCATools/ontology-development-kit/releases/latest).
+2. Start a new branch ([branch tag pattern](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version)).
+3. Pull the ODK docker image using docker in your terminal.
+4. Check the [latest release notes](https://github.com/INCATools/ontology-development-kit/releases/latest) to see if you have pulled a "point release" or a "major release". Make sure to at least review the highlights.
+5. If this is a major release, recompile the ODK Makefile.
+6. Load GENEPIO and have a quick check to see that things are as expected.
+
+**Step-by-Step**
 
 1. **Check to see if your current ODK version is out of date with the [latest release](https://github.com/INCATools/ontology-development-kit/releases/latest).**
 
@@ -98,7 +126,16 @@ sh run.sh update_repo
 
 6. **Load GENEPIO and have a quick check to see that things are as expected.** E.g., Direct imports are present, Classes have labels, only see the expected COB/BFO classes at the top level, etc.
 
+***
 # Running ODK
+
+**Quick Reference**
+
+1. Change your directory to the location of `run.sh`
+2. Check `run.sh` is working (optional).
+3. Use `sh run.sh [TOOL COMMANDS]`.
+
+**Step-by-Step**
 
 To run ODK in GENEPIO we will be using `run.sh` (also know as `odk.sh`), the wrapper script shipped with ODK ontology update. The wrapper script is used to invoke ODK via docker; i.e., we aren't entering the container ourselves we terminal, we are using `run.sh` to manage the input, output, and tool calls to the container. Consequently, the container will appear inactive unless you are running the wrapper script.
 
@@ -120,6 +157,7 @@ sh run.sh robot --version
 
 If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
 
+***
 ## Refresh Imports
 
 - **Refresh all GENEPIO imports.** Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see the wikipage: [Imports ‐ External (ODK & OntoFox)](https://github.com/GenEpiO/genepio/wiki/Imports-%E2%80%90-External-(ODK-&-OntoFox)). This will only run over changed files.
@@ -131,6 +169,7 @@ sh run.sh make
 
 NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports.
 
+***
 ## Rebuild
 
 - **Rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.**
@@ -139,7 +178,7 @@ NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as 
 ```
 sh run.sh make
 ```
-
+***
 ## Prepare Release
 
 To run the entire automated ODK release pipeline. This assembles, builds, and reasons over ontology components before copying the release files to the top-level directory.
@@ -158,6 +197,7 @@ sh run.sh make prepare_release
 sh run.sh make IMP=false prepare_release
 ```
 
+***
 ## ROBOT Commands
 
 The general format for executing ROBOT commands using ODK (via `src/ontology/run.sh`) is shown below. **For more GENEPIO specific curation examples go to [WIKI LINK HERE].** For more information on the ROBOT tool and the commands it can perform, go to: https://robot.obolibrary.org. Additional guidance and tutorials are also available in the [OBO Academy OBook](https://oboacademy.github.io/obook/) under "Tutorials" > "Ontology Pipelines - ODK, ROBOT, etc".
