@@ -1,5 +1,7 @@
-Branch General Pattern: `{user}-{tag}-{context}`
+# Branch General Pattern
+`{user}-{tag}-{context}`
 
+# Tag Matrix
 _Note: "Required" only when applicable._
 | Tag | Scope | Required | Description | Pattern | Branch Example |
 |-----|-------|----------|-------------|---------|---------|
