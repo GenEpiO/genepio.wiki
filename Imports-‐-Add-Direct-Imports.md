@@ -6,7 +6,12 @@
 
 [pending]
 
-# Protocol
+***
+# Add Direct Imports
+
+## Quick Reference
+
+## Step-by-Step
 
 1. Generate your import.owl file.
 
@@ -27,6 +32,12 @@
 7. Select `Finish` in the "Confirm Imports" that appears after upload.
 <img width="600" height="359" alt="Screenshot 2026-03-30 162253 highight" src="https://github.com/user-attachments/assets/f0d73d7c-99d1-457a-a8b8-50c0f5c79a7d" />
 
-
 8. Go to the `Active Ontology` tab and confirm your import file as uploaded as expected.
 <img width="600" height="328" alt="Screenshot 2026-03-30 162417 highlight" src="https://github.com/user-attachments/assets/d3d5860d-1340-44c0-ba12-a60e01f15ab1" />
+
+***
+# Remove Direct Imports
+
+**UNDER CONSTRUCTION**
+
+need to remove artifacts from catalogue file.
