@@ -65,13 +65,15 @@ sh run.sh robot template --template imports/robot/test.tsv --input "genepio-full
 
 # Protocol: Merging Temporary Tables
 
-[UNDER CONSTRUCTION]
-<Put detailed protocol and guidance here>
-
 ## Quick Reference
 
 [UNDER CONSTRUCTION]
 <Super concise version see example under external imports>
+
+## Step-by-Step
+
+[UNDER CONSTRUCTION]
+<Put detailed protocol and guidance here>
 
 # Protocol: Removing Static Tables from Direct Imports
 
