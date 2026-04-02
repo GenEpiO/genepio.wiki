@@ -7,6 +7,10 @@ _NOTES:_
 - _Command line inputs are preceded by the operating system they have been tested on (E.g._ `MacOS/Linux` _and/or_ `Windows` _)._
 - _`Linux` users may have to append `sudo` in front of terminal command depending on the distro they use (e.g., Ubuntu would require `sudo`)._
 
+# GENEPIO Stable ODK Version
+**GENEPIO is only guaranteed to be stable with the ODK version specified below.** Always ensure the Docker container is using this stable ODK image _before_ executing the Makefile. Failure to do so will cause ODK to default to the latest release, which _is not guaranteed to be compatible with GENEPIO._
+* **ODK 1.5.4**
+
 # Introduction
 “The [Ontology Development Kit (ODK)] is - a toolbox of various ontology related tools such as ROBOT, owltools, dosdp-tools and many more, bundled as a docker image - a set of executable workflows for managing your ontology's continuous integration, quality control, releases and dynamic imports” - https://incatools.github.io/ontology-development-kit/ (Accessed: 2026-02-05)
 
