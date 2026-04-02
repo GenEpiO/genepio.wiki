@@ -51,7 +51,25 @@ imports/
 └── *_import.owl              # ODK-generated release import OWLs (DO NOT EDIT)
 ```
 
+
+
 # Protocol: Update Imports
+
+## Quick Reference
+
+**ODK‑Managed Import**
+
+1. Edit `src/ontology/imports/*_terms.txt`.
+2. Run ODK image via Docker Desktop.
+3. Navigate to ODK wrapper script directory `src/ontology`.
+4. Refresh imports by running `sh run.sh make`.
+
+**OntoFox‑Managed Import**
+
+1. Edit `src/ontology/imports/*_ontofox.txt`.
+2. Run ODK image via Docker Desktop.
+3. Navigate to ODK wrapper script directory `src/ontology`.
+4. Refresh imports by running `sh run.sh make`.
 
 ## Step 1 - Update Import Configs
 
@@ -103,25 +121,17 @@ sh run.sh make
 ```
 > _NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports._
 
-## Quick Reference
 
-**ODK‑Managed Import**
 
-1. Edit `src/ontology/imports/*_terms.txt`.
-2. Run ODK image via Docker Desktop.
-3. Navigate to ODK wrapper script directory `src/ontology`.
-4. Refresh imports by running `sh run.sh make`.
-
-**OntoFox‑Managed Import**
-
-1. Edit `src/ontology/imports/*_ontofox.txt`.
-2. Run ODK image via Docker Desktop.
-3. Navigate to ODK wrapper script directory `src/ontology`.
-4. Refresh imports by running `sh run.sh make`.
 
 # Protocol: Add New Imports
 
 [to be written]
+
+## Quick Reference
+
+## Step-by-Step
+
 
 # Troubleshooting
 
