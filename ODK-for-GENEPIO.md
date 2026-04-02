@@ -34,7 +34,6 @@ For more detailed steps (Windows and Mac/Linux users) refer to: [OBO Academy - G
 ```
 docker –-version
 ```
-> EXAMPLE OUTPUT: <br /> Docker version 11.1.1, build 1a1a111
 
 ## Installing ODK
 
@@ -51,9 +50,10 @@ docker pull obolibrary/odkfull:v1.5.4
 ```
 docker ps
 ```
-
-> Example output:
-> <br /> CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
+```
+EXAMPLE OUTPUT:
+CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
+```
 
 > NOTE: This is the expected output since no containers are running, at least for ODK purposes. The ODK container will be activated for use via the `run.sh` (aka `odk.sh`) wrapper script in the GENEPIO repository. 
 
@@ -63,9 +63,11 @@ docker ps
 ```
 docker ps -a
 ```
-> Example output: 
-> <br /> CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
-> <br /> 055a17a85efa   obolibrary/odkfull   "/usr/local/sbin/odk…"   5 minutes ago   Up 5 minutes             happy_gauss
+```
+EXAMPLE OUTPUT:
+CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS     NAMES
+055a17a85efa   obolibrary/odkfull   "/usr/local/sbin/odk…"   5 minutes ago   Up 5 minutes             happy_gauss
+```
 
 ## Updating ODK
 
@@ -88,7 +90,13 @@ docker pull obolibrary/odkfull:latest
 
 4. **Check the [latest release notes](https://github.com/INCATools/ontology-development-kit/releases/latest) to see if you have pulled a "point release" or a "major release".** Make sure to at least review the highlights. You don't need to do anything further for a point release, but a major release will have specific instructions for how the repo should be updated. Bring a major release repository update to the attention of the GENEPIO dev team before pushing any changes.
 
-5. **Load GENEPIO and have a quick check to see that things are as expected.** E.g., Direct imports are present, Classes have labels, only see the expected COB/BFO classes at the top level, etc.
+5. **If this is a major release, you'll need to recompile the ODK Makefile using the follow command as described in the release notes.** This is NOT NECESSARY for point releases.
+
+```
+sh run.sh update_repo
+```
+
+6. **Load GENEPIO and have a quick check to see that things are as expected.** E.g., Direct imports are present, Classes have labels, only see the expected COB/BFO classes at the top level, etc.
 
 # Running ODK
 
@@ -107,17 +115,14 @@ cd ~/Documents/GitHub/genepio/src/ontology
 ```
 sh run.sh robot --version
 ```
-> Example output: 
-> <br /> ROBOT version 1.9.8
 
 3. **Use `sh run.sh [TOOL COMMANDS]`.** 
 
 If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
 
 ## Refresh Imports
-Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see the wikipage: [Imports ‐ External (ODK & OntoFox)](https://github.com/GenEpiO/genepio/wiki/Imports-%E2%80%90-External-(ODK-&-OntoFox)). This will only run over changed files.
 
-- **Refresh all GENEPIO imports.**:
+- **Refresh all GENEPIO imports.** Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see the wikipage: [Imports ‐ External (ODK & OntoFox)](https://github.com/GenEpiO/genepio/wiki/Imports-%E2%80%90-External-(ODK-&-OntoFox)). This will only run over changed files.
 
 `MacOS/Linux`
 ```
@@ -126,22 +131,18 @@ sh run.sh make
 
 NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports.
 
-## Rebuild
+## Rebuild GENEPIO
 
-To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.
-
-- **Rebuild GENEPIO**:
+- **Rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.**
 
 `MacOS/Linux`
 ```
 sh run.sh make
 ```
 
-## Rebuild
+## Recompile ODK
 
-To rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.
-
-- **Update GENEPIO Repository**:
+- **Apply changes to the ODK configuration or switch to a newer ODK version.**
 
 `MacOS/Linux`
 ```
