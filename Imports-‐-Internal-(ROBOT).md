@@ -41,7 +41,8 @@ imports/
 └── *_import.owl                  # ODK-generated release import OWLs (DO NOT EDIT)
 ```
 
-# Protocol: Update Tables
+***
+# Update Tables
 
 ## Quick Reference
 
@@ -60,10 +61,8 @@ imports/
 sh run.sh robot template --template imports/robot/test.tsv --input "genepio-full.owl" --ontology-iri "http://purl.obolibrary.org/obo/genepio/imports/test.owl" --output imports/test.owl
 ```
 
-
-
-
-# Protocol: Merging Temporary Tables
+***
+# Merging Temporary Tables
 
 ## Quick Reference
 
@@ -75,12 +74,7 @@ sh run.sh robot template --template imports/robot/test.tsv --input "genepio-full
 [UNDER CONSTRUCTION]
 <Put detailed protocol and guidance here>
 
-# Protocol: Removing Static Tables from Direct Imports
-
-**UNDER CONSTRUCTION**
-
-need to remove artifacts from catalogue file.
-
+***
 # Static Tables ROBOT Commands
 
 ROBOT commands quick reference for copy-paste repeatedly reference static tables.
