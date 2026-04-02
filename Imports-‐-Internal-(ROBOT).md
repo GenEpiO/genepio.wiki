@@ -48,7 +48,7 @@ imports/
 [UNDER CONSTRUCTION]
 <Super concise version see example under external imports>
 
-## Step-by-Step Walkthrough
+## Step-by-Step
 
 [UNDER CONSTRUCTION]
 
