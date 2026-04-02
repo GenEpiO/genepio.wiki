@@ -2,14 +2,11 @@
 
 ---
 
-_NOTES:_
-- _If you’re using a different operating system and identifier OS‑specific steps that aren’t covered here, please share those so we can help future users in the same situation._
-- _Command line inputs are preceded by the operating system they have been tested on (E.g._ `MacOS/Linux` _and/or_ `Windows` _)._
-- _`Linux` users may have to append `sudo` in front of terminal command depending on the distro they use (e.g., Ubuntu would require `sudo`)._
+NOTE: _`Linux` users may have to append `sudo` in front of terminal command depending on the distro they use (e.g., Ubuntu would require `sudo`)._
 
 # GENEPIO Stable ODK Version
 **GENEPIO is only guaranteed to be stable with the ODK version specified below.** Always ensure the Docker container is using this stable ODK image _before_ executing the Makefile. Failure to do so will cause ODK to default to the latest release, which _is not guaranteed to be compatible with GENEPIO._
-* **ODK 1.5.4**
+* [**ODK 1.5.4**](https://github.com/INCATools/ontology-development-kit/releases/tag/v1.5.4)
 
 # Introduction
 “The [Ontology Development Kit (ODK)] is - a toolbox of various ontology related tools such as ROBOT, owltools, dosdp-tools and many more, bundled as a docker image - a set of executable workflows for managing your ontology's continuous integration, quality control, releases and dynamic imports” - https://incatools.github.io/ontology-development-kit/ (Accessed: 2026-02-05)
@@ -41,11 +38,11 @@ docker –-version
 
 ## Installing ODK
 
-1. **Pull the ODK docker image using docker in your terminal.** This will take some time. You will  want to do this periodically to update your version of ODK.
+1. **Pull the ODK docker image using docker in your terminal.** This will take some time. You will  want to do this periodically to update your version of ODK. **Make sure pull the [GENEPIO stable ODK version](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version) declared at the top of this wiki page.
 
 `MacOS/Linux`
 ```
-docker pull obolibrary/odkfull
+docker pull obolibrary/odkfull:v1.5.4
 ```
 
 2. **You can check and see your container docker is running** by listing all running docker containers:
@@ -78,6 +75,9 @@ docker ps -a
 ```
 sh run.sh make odkversion
 ```
+
+2. Start a new branch dedicated to updating the ODK version; use the approrpiate [branch tag pattern](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version).
+
 
 2. **Pull the ODK docker image using docker in your terminal.** This will take some time. 
 
