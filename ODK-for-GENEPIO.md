@@ -131,22 +131,13 @@ sh run.sh make
 
 NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports.
 
-## Rebuild GENEPIO
+## Rebuild
 
 - **Rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.**
 
 `MacOS/Linux`
 ```
 sh run.sh make
-```
-
-## Recompile ODK
-
-- **Apply changes to the ODK configuration or switch to a newer ODK version.**
-
-`MacOS/Linux`
-```
-sh run.sh update_repo
 ```
 
 ## Prepare Release
