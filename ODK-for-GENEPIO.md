@@ -160,7 +160,7 @@ If you've gotten this far, congratulations! Now you can use ODK to invoke tools 
 ***
 ## Refresh Imports
 
-- **Refresh all GENEPIO imports.** Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see the wikipage: [Imports ‐ External (ODK & OntoFox)](https://github.com/GenEpiO/genepio/wiki/Imports-%E2%80%90-External-(ODK-&-OntoFox)). This will only run over changed files.
+**Refresh all GENEPIO imports.** Here we are refreshing import files, based on changes to their `[ontology]_ontofox.txt` or `[ontology]_terms.txt` specification files (for more information see the wikipage: [Imports ‐ External (ODK & OntoFox)](https://github.com/GenEpiO/genepio/wiki/Imports-%E2%80%90-External-(ODK-&-OntoFox)). This will only run over changed files.
 
 `MacOS/Linux`
 ```
@@ -172,7 +172,7 @@ NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as 
 ***
 ## Rebuild
 
-- **Rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.**
+**Rebuild/remake GENEPIO is to regenerate `src/ontology/genepio.owl`, including refreshing any import files.**
 
 `MacOS/Linux`
 ```
@@ -183,14 +183,14 @@ sh run.sh make
 
 To run the entire automated ODK release pipeline. This assembles, builds, and reasons over ontology components before copying the release files to the top-level directory.
 
-- **Make a new GENEPIO release, including refreshing imports**:
+**Make a new GENEPIO release, including refreshing imports**:
 
 `MacOS/Linux`
 ```
 sh run.sh make prepare_release
 ```
 
-- **Make a new GENEPIO release, without refreshing imports**:
+**Make a new GENEPIO release, without refreshing imports**:
 
 `MacOS/Linux`
 ```
