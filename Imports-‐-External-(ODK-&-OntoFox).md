@@ -53,7 +53,7 @@ imports/
 
 
 
-# Protocol: Update Imports
+# Update Imports
 
 ## Quick Reference
 
@@ -124,7 +124,7 @@ sh run.sh make
 
 
 
-# Protocol: Add New Imports
+# Add New Imports
 
 [to be written]
 
