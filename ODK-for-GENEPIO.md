@@ -38,7 +38,7 @@ docker –-version
 
 ## Installing ODK
 
-1. **Pull the ODK docker image using docker in your terminal.** This will take some time. You will  want to do this periodically to update your version of ODK. **Make sure pull the [GENEPIO stable ODK version](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version) declared at the top of this wiki page.
+1. **Pull the ODK docker image using docker in your terminal.** This will take some time. You will  want to do this periodically to update your version of ODK. Make sure pull the [GENEPIO stable ODK version](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version) declared at the top of this wiki page.
 
 `MacOS/Linux`
 ```
@@ -76,17 +76,19 @@ docker ps -a
 sh run.sh make odkversion
 ```
 
-2. Start a new branch dedicated to updating the ODK version; use the approrpiate [branch tag pattern](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version).
+2. **Start a new branch dedicated to updating the ODK version; use the appropriate [branch tag pattern](https://github.com/GenEpiO/genepio/wiki/ODK-for-GENEPIO#genepio-stable-odk-version).**
 
 
-2. **Pull the ODK docker image using docker in your terminal.** This will take some time. 
+3. **Pull the ODK docker image using docker in your terminal.** This will take some time. 
 
 `MacOS/Linux`
 ```
 docker pull obolibrary/odkfull:latest
 ```
 
-3. **Check the [latest release notes](https://github.com/INCATools/ontology-development-kit/releases/latest) to see if you have pulled a "point release" or a "major release".** You don't need to do anything further for a point release, but a major release will have specific instructions for how the repo should be updated. Bring a major release repository update to the attention of the GENEPIO dev team before pushing any changes.
+4. **Check the [latest release notes](https://github.com/INCATools/ontology-development-kit/releases/latest) to see if you have pulled a "point release" or a "major release".** Make sure to at least review the highlights. You don't need to do anything further for a point release, but a major release will have specific instructions for how the repo should be updated. Bring a major release repository update to the attention of the GENEPIO dev team before pushing any changes.
+
+5. **Load GENEPIO and have a quick check to see that things are as expected.** E.g., Direct imports are present, Classes have labels, only see the expected COB/BFO classes at the top level, etc.
 
 # Running ODK
 
