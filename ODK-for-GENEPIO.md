@@ -7,7 +7,7 @@ NOTE: _`Linux` users may have to append `sudo` in front of terminal command depe
 # GENEPIO Stable ODK Version
 > [!CAUTION]
 > **GENEPIO is only guaranteed to be stable with the ODK version specified below.** 
-* [**ODK 1.5.4**](https://github.com/INCATools/ontology-development-kit/releases/tag/v1.5.4)
+* [**ODK 1.6.1**](https://github.com/INCATools/ontology-development-kit/releases/tag/v1.6.1)
 
 
 
