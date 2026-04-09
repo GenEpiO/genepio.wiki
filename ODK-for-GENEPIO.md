@@ -118,13 +118,15 @@ docker pull obolibrary/odkfull:latest
 
 4. **Check the [latest release notes](https://github.com/INCATools/ontology-development-kit/releases/latest) to see if you have pulled a "point release" or a "major release".** Make sure to at least review the highlights. You don't need to do anything further for a point release, but a major release will have specific instructions for how the repo should be updated. Bring a major release repository update to the attention of the GENEPIO dev team before pushing any changes.
 
-5. **If this is a major release, you'll need to recompile the ODK Makefile using the follow command as described in the release notes.** This is NOT NECESSARY for point releases.
+5. [Under Construction - may need to include `sh run.sh make clear` step.]
+
+6. **If this is a major release, you'll need to recompile the ODK Makefile using the follow command as described in the release notes.** This is NOT NECESSARY for point releases.
 
 ```
 sh run.sh update_repo
 ```
 
-6. **Load GENEPIO and have a quick check to see that things are as expected.** E.g., Direct imports are present, Classes have labels, only see the expected COB/BFO classes at the top level, etc.
+7. **Load GENEPIO and have a quick check to see that things are as expected.** E.g., Direct imports are present, Classes have labels, only see the expected COB/BFO classes at the top level, etc.
 
 ***
 # Running ODK
