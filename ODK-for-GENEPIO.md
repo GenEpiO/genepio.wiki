@@ -53,7 +53,7 @@ docker –-version
 
 `MacOS/Linux`
 ```
-docker pull obolibrary/odkfull:v1.5.4
+docker pull obolibrary/odkfull:v1.6.1
 ```
 
 2. **You can check and see your container docker is running** by listing all running docker containers:
