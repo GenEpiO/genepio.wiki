@@ -9,9 +9,9 @@ NOTE: _`Linux` users may have to append `sudo` in front of terminal command depe
 > **GENEPIO is only guaranteed to be stable with the ODK version specified below.** 
 * [**ODK 1.6.1**](https://github.com/INCATools/ontology-development-kit/releases/tag/v1.6.1)
 
+**Before running the Makefile, ensure the Docker container is using the GENEPIO‑supported stable ODK image.** If this is not set, ODK will default to pulling the latest release, which is not guaranteed to be compatible with GENEPIO.
 
-
-Always ensure the Docker container is using this stable ODK image _before_ executing the Makefile. Failure to do so will cause ODK to default to the latest release, which _is not guaranteed to be compatible with GENEPIO._
+**When you are not using the latest ODK release**, always prefix ODK commands with the GENEPIO stable version tag (**`ODK_TAG=v#.#.#`**). For clarity and consistency, this tag has been added to all command‑line examples unless the latest ODK version is explicitly required.
 
 # Introduction
 “The [Ontology Development Kit (ODK)] is - a toolbox of various ontology related tools such as ROBOT, owltools, dosdp-tools and many more, bundled as a docker image - a set of executable workflows for managing your ontology's continuous integration, quality control, releases and dynamic imports” - https://incatools.github.io/ontology-development-kit/ (Accessed: 2026-02-05)
@@ -101,7 +101,7 @@ CONTAINER ID   IMAGE                COMMAND                  CREATED         STA
 
 1. **Check to see if your current ODK version is out of date with the [latest release](https://github.com/INCATools/ontology-development-kit/releases/latest).**
 
-`MacOS/Linux`
+`MacOS/Linux` : Latest ODK
 ```
 sh run.sh make odkversion
 ```
@@ -134,8 +134,8 @@ sh run.sh update_repo
 **Quick Reference**
 
 1. Change your directory to the location of `run.sh`
-2. Check `run.sh` is working (optional).
-3. Use `sh run.sh [TOOL COMMANDS]`.
+2. Check `ODK_TAG=v#.#.# run.sh` is working (optional).
+3. Use `ODK_TAG=v#.#.# sh run.sh [TOOL COMMANDS]`.
 
 **Step-by-Step**
 
@@ -152,10 +152,10 @@ cd ~/Documents/GitHub/genepio/src/ontology
 
 `MacOS/Linux`
 ```
-sh run.sh robot --version
+ODK_TAG=v#.#.# sh run.sh robot --version
 ```
 
-3. **Use `sh run.sh [TOOL COMMANDS]`.** 
+3. **Use `ODK_TAG=v#.#.# sh run.sh [TOOL COMMANDS]`.** 
 
 If you've gotten this far, congratulations! Now you can use ODK to invoke tools from the ODK toolkit!
 
@@ -166,7 +166,7 @@ If you've gotten this far, congratulations! Now you can use ODK to invoke tools 
 
 `MacOS/Linux`
 ```
-sh run.sh make
+ODK_TAG=v#.#.# sh run.sh make
 ```
 
 NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as that has been failing to process the ODK txt imports.
@@ -178,7 +178,7 @@ NOTE (2026-02-11): We aren't using `refresh-imports` or `refresh-<ontology>` as 
 
 `MacOS/Linux`
 ```
-sh run.sh make
+ODK_TAG=v#.#.# sh run.sh make
 ```
 ***
 ## Prepare Release
@@ -189,14 +189,14 @@ To run the entire automated ODK release pipeline. This assembles, builds, and re
 
 `MacOS/Linux`
 ```
-sh run.sh make prepare_release
+ODK_TAG=v#.#.# sh run.sh make prepare_release
 ```
 
 **Make a new GENEPIO release, without refreshing imports**:
 
 `MacOS/Linux`
 ```
-sh run.sh make IMP=false prepare_release
+ODK_TAG=v#.#.# sh run.sh make IMP=false prepare_release
 ```
 
 ***
@@ -206,12 +206,12 @@ The general format for executing ROBOT commands using ODK (via `src/ontology/run
 
 `MacOS/Linux`
 ```
-sh run.sh robot [ROBOT COMMANDS HERE]
+ODK_TAG=v#.#.# sh run.sh robot [ROBOT COMMANDS HERE]
 ```
 
 EXAMPLE:
 ```
-sh run.sh robot export --input genepio.owl --header "ID|LABEL|SYNONYMS" --export genepio_terms.csv
+ODK_TAG=v#.#.# sh run.sh robot export --input genepio.owl --header "ID|LABEL|SYNONYMS" --export genepio_terms.csv
 ```
 
 # [Makefile](https://github.com/GenEpiO/genepio/blob/master/src/ontology/Makefile) Command Reference
