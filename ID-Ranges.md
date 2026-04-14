@@ -10,7 +10,7 @@ ID ranges are managed in [`genepio-idranges.owl`](https://github.com/GenEpiO/gen
 
 If you are wanting your own range, and are currently a curator at the Center for Infectious Disease Genomics and One Health (CIDGOH), create a new ID range for yourself within [`genepio-idranges.owl`](https://github.com/GenEpiO/genepio/blob/master/src/ontology/genepio-idranges.owl) using a subset of the "ADDITONAL EDITOR" range. Don't forget to remove the range you have taken from the "ADDITIONAL EDITOR" values. We recommend you double check with the CIDGOH GenEpiO team for final vetting and approval before proceeding. If you are not part of the CIDGOH team and would like to request an ID range, please create a request using GenEpiO's GitHub [issues](https://github.com/GenEpiO/genepio/issues/new).
 
-# Automatically Load ID Range
+# Load Automatically from File
 
 Once you have an assigned range, you can select it from the list of available ID ranges when you load GenEpiO in Protégé. There are a couple things you can do if you want to automate this step so that you don't have to select your ID range every time you load.
 
@@ -32,7 +32,7 @@ Alternatively, you can go to your range within [`genepio-idranges.owl`](https://
 
 <p align="center"><img width="400" height="302" alt="protege user" src="https://github.com/user-attachments/assets/62508765-fbea-465b-9600-d2b417780df4" /></p>
 
-# Manually Enter ID Range
+# Load Automatically from Protégé
 
 Go to `File` > `Preferences...` > `New entities` and make sure you have the following settings:
 
