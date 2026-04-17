@@ -43,6 +43,17 @@ docker –-version
 ***
 ## Installing ODK
 
+[UNDER CONSTRUCTION]
+
+1. **Run `sh run.sh make odkversion`.**
+> If you do not have the stable GENEPIO ODK prepared the makefile will automatically pull it from docker and then run your command.
+> Example output:
+```
+Unable to find image 'obolibrary/odkfull:v1.6.1' locally
+v1.6.1: Pulling from obolibrary/odkfull
+...
+```
+
 **Quick Reference**
 1. Pull the ODK docker image.
 2. Check to see docker container is running (optional).
