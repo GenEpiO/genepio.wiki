@@ -126,7 +126,7 @@ sh run.sh make
 
 # Add New Imports
 
-[to be written]
+[to be written; note when to add a new one to general vs it's own (short answer is the size; which we also need to decide a threshold of)]
 
 ## Quick Reference
 
