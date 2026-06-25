@@ -210,6 +210,8 @@ ODK_TAG=v#.#.# sh run.sh make prepare_release
 ODK_TAG=v#.#.# sh run.sh make IMP=false prepare_release
 ```
 
+**Then, you'll need to prepare a [GitHub release](https://github.com/GenEpiO/genepio/releases).** Include the `GenEpiO v#.#` label, `v#.#` tag, and an overarching description of the changes that occurred in the commits.
+
 ***
 ## ROBOT Commands
 
