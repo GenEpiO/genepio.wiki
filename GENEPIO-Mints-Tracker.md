@@ -1,4 +1,4 @@
-**The Mints Tracker was built to support GENEPIO curators in their quest to make sure every mint is accounted for and merged into [genepio.owl](https://github.com/GenEpiO/genepio/blob/master/genepio.owl).**
+**The GENEPIO Mints Tracker** was built to support GENEPIO curators in their quest to make sure every mint is accounted for and merged into [genepio.owl](https://github.com/GenEpiO/genepio/blob/master/genepio.owl).
 
 **What it does:** The GENEPIO Mints Tracker determines where each of the GENEPIO mints stands in terms of the curation workflow, and finds out where each mint can be found in GENEPIO's Google Sheets ecosystem. It then automatically uploads these results to the [Mints Review sheet](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?gid=1337774973#gid=1337774973) (screenshot below). 
 
@@ -10,4 +10,4 @@
 
 **Can the Tracker be used for other ontologies too?** Yes! The Tracker can be used for any ontology so long as the mints sheets, OWL file, ROBOT tables and curation sheets meet a few formatting requirements. See the [repository](https://github.com/miseminger/GoogleSheetsSpellbook) for more information on how to adapt the Tracker to your use case.
 
-**Authorship:** The Mints Tracker was developed by Madeline Iseminger ([@miseminger](https://github.com/miseminger)) in 2026.
+**Authorship:** The Mints Tracker was created by Madeline Iseminger ([@miseminger](https://github.com/miseminger)) in 2026.
