@@ -10,4 +10,4 @@ The Mints Tracker was built to support GENEPIO curators in their quest to make s
 
 **Can the Tracker be used for other ontologies too?** Yes! The Tracker can be used for any ontology so long as the mints sheets, OWL file, ROBOT tables and curation sheets meet a few formatting requirements. See the [repository](https://github.com/miseminger/GoogleSheetsSpellbook) for more information on how to adapt the Tracker to your use case.
 
-**Authorship:** The Mints Tracker was developed by Madeline Iseminger [@miseminger](https://github.com/miseminger) in 2026.
+**Authorship:** The Mints Tracker was developed by Madeline Iseminger ([@miseminger](https://github.com/miseminger)) in 2026.
