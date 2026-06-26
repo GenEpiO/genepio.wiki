@@ -2,7 +2,7 @@
 
 **What it does:** The GENEPIO Mints Tracker determines where each of the GENEPIO mints stands in terms of the curation workflow, and finds out where each mint can be found in GENEPIO's Google Sheets ecosystem. It stores its findings in the [Mints Review sheet](https://docs.google.com/spreadsheets/d/1Ieo0jokfXBbWIQv32g5D5s7x8FIeh7f-gGX6qI6AhN0/edit?gid=1337774973#gid=1337774973) (screenshot below). 
 
-<img width="1669" height="309" alt="image" src="https://github.com/user-attachments/assets/eb9f1d00-7df5-4d44-81ef-e7cdb01211b1" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/eb9f1d00-7df5-4d44-81ef-e7cdb01211b1" />
 
 **More specifically:** The Mints Tracker is a Python script that uses the [Google Sheets API](https://github.com/googleapis/google-api-python-client/tree/main/docs). It searches for each of the mints in [genepio.owl](https://github.com/GenEpiO/genepio/blob/master/genepio.owl), the GENEPIO Robot tables, and GENEPIO curation sheets, and generates a report of where each mint is found and what kind of match was discovered there (``id_match``, ``label_match``, ``id_and_label_match``, or ``no_match``). From there, it automatically updates the "merged" column for each of the mints sheets. The Mints Tracker also takes note of duplicated labels in the mints sheets and counts how many mints are found or not for each subset.
 
