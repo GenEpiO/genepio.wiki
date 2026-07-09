@@ -6,6 +6,8 @@ This wiki page describes how to create and use SSSOM files in the context of GEN
 
 # Creating an SSSOM TSV
 
+The full documentation for the TSV serialisation can be found at https://mapping-commons.github.io/sssom/dev/spec-formats-tsv/. This is a condensed version for GENEPIO.
+
 ## The metadata block
 
 ## The content
