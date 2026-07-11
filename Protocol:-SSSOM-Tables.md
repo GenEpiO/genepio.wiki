@@ -25,21 +25,6 @@ The full documentation for the TSV serialisation can be found at https://mapping
 #creator_id:																																															
 #  - "orcid:0000-0002-0548-891X"
 ```
-#curie_map:																																															
-#  BCIO: https://www.bciosearch.org/BCIO_																																															
-#  GENEPIO: http://purl.obolibrary.org/obo/GENEPIO_																																															
-#  NCIT: http://purl.obolibrary.org/obo/NCIT_																																															
-#  OMRSE: http://purl.obolibrary.org/obo/OMRSE_																																															
-#  semapv: https://w3id.org/semapv/vocab/																																															
-#  skos: "http://www.w3.org/2004/02/skos/core#"																																															
-#  orcid: https://orcid.org/																																															
-#mapping_set_id: genepio_ncit_replacement																																															
-#mapping_set_description: SSSOM serialization of mappings for NCIT term replacements in GENEPIO.																																															
-#license: https://creativecommons.org/licenses/by/4.0/																																															
-#mapping_date: 2026-05-27																																															
-#creator_id:																																															
-#  - "orcid:0000-0002-0548-891X"
-```
 mapping_set_id
 - SSSOM requirements: https://mapping-commons.github.io/sssom/dev/mapping_set_id/
 - Relevant Git issue: https://github.com/mapping-commons/sssom/issues/543
