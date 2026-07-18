@@ -27,9 +27,11 @@ The SSSOM file consist of two sections: the metadata block at the start of the d
 #creator_id:																																															
 #  - "orcid:0000-0002-0548-891X"
 ```
-For your own SSSOM file, copy the above block into an empty TSV file. Customize it by modifying the values for each of the keys. For ``curie_map``, keep the lines for ``GENEPIO``, ``semapv``, ``skos``, and ``orcid`` as they are (you'll always need these), and change the others to match the CURIEs you're referencing in the content block.
+For your own SSSOM file, copy the above block into an empty TSV file. Customize it by modifying the values for each of the keys. 
 
-More information about each of the keys in the metadata block can be found on the SSSOM site. Here's the link to information about ``curie_map``: https://mapping-commons.github.io/sssom/dev/curie_map/. Change ``curie_map`` in the URL to any other key in the metadata block to reach the info page for that key.
+For ``curie_map``, keep the lines for ``GENEPIO``, ``semapv``, ``skos``, and ``orcid`` as they are (you'll always need these), and change the others to match the CURIEs you're referencing in the content block.
+
+More information about each of the keys in the metadata block can be found on the SSSOM site. E.g., for ``curie_map``, see: https://mapping-commons.github.io/sssom/dev/curie_map/. Change ``curie_map`` in this URL to any other key in the metadata block to reach the info page for that key.
 
 **mapping_set_id**: I was confused by ``mapping_set_id`` at first, so here are some notes and a link to a Git issue about it. Ideally the value for ``mapping_set_id`` is a resolvable, globally unique, permanent link to the SSSOM file. My SSSOM file doesn't have a permanent URL at the time of writing because it hasn't been merged into the main branch yet. As such, I've opted to use a non-resolvable string identifier for ``mapping_set_id`` (at least for now).
 - SSSOM requirements: https://mapping-commons.github.io/sssom/dev/mapping_set_id/
