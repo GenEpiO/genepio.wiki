@@ -8,6 +8,8 @@ This wiki page describes how to create and use SSSOM files in the context of GEN
 
 The full documentation for the TSV serialisation can be found at https://mapping-commons.github.io/sssom/dev/spec-formats-tsv/. This is a condensed version for GENEPIO.
 
+The SSSOM file consist of two sections: the metadata block at the start of the document, and the content block underneath it.
+
 ## The metadata block
 ```
 #curie_map:																																															
